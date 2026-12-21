@@ -1,6 +1,6 @@
 # The Lost Vault: Crownbearer
 
-**[Download Crownbearer for Windows](https://raw.githubusercontent.com/RChen-07/The-Lost-Vault--Crownbearer/main/Crownbearer.exe)** · Age of Beasts · 64-bit · 19.7 MB
+**[Download Crownbearer for Windows](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · Age of Beasts · 64-bit · 19.7 MB
 
 Double-click `Crownbearer.exe` to play. No installation is required, and the game runs offline.
 
