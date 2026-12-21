@@ -1,34 +1,359 @@
 # The Lost Vault: Crownbearer
 
-A 1280x720 2D story RPG made with Pygame. It has 3 playable classes, 3 difficulty modes, 18 rooms, 17 enemies and bosses, 9 weapons, 8 accessories, 8 skills, NPC side quests, a merchant shop, a secret treasury, a bestiary, 16 achievements, procedural pixel-style artwork, and synthesized audio and music.
+**[Download Crownbearer for Windows](https://raw.githubusercontent.com/RChen-07/The-Lost-Vault--Crownbearer/main/Crownbearer.exe)** · Age of Beasts · 64-bit · 19.7 MB
 
-## Run
+Double-click `Crownbearer.exe` to play. No installation is required, and the game runs offline.
 
-Install Pygame if needed:
+**Age of Beasts** connects the kingdom's 61 destinations with a scrolling road map, adds three hidden settlements and lets you face all 30 guardians in real time. The original scenes, quest lines, turn-based battles, Cairn Valley and Far Reach are still available.
+
+For a boss challenge right away, press **B** at the title. For your first hunt, finish the opening conversation and press **F2**. Hold **Ctrl** to reach the smoking footprints, then press **E**.
+
+## Play on Windows
+
+If the download doesn't start, open [Crownbearer.exe](./Crownbearer.exe) on GitHub and select **Download raw file**. If you have the ZIP, extract it first.
+
+The executable includes Python, Pygame, the artwork and all four music tracks. The build is unsigned, so Windows may show a publisher warning.
+
+1. Press **Enter** to continue or start. **1–3** select a slot and **N** starts a new journey. Choose a lineage and press **Enter**. Finish the opening conversation.
+2. Walk with **WASD** or the arrow keys and use **E** to interact. Press **Z** on the field to visit Cairn Valley. The guild door is directly north. Press **T** on the title screen for practice battles that leave your campaign alone.
+3. Press **F10** for display size, control bindings, combat speed, assisted timing, contrast and reduced flashes. **F11** toggles fullscreen. **M** mutes the game. The default controls below also appear in game after rebinding.
+4. To try a gamepad, use the left stick or D-pad, **A** to interact or confirm and **B** to go back. **Back / Select** opens a grid of commands, including numbers for multiple-choice replies. In dodge waves try **A** to dash, **X** to slash, **Y** to jump, and the shoulder buttons for reflect and arts. Controller layouts can vary.
+
+**Keep your progress.** The executable stores the three slots, backups and preferences under `%LOCALAPPDATA%\Crownbearer`. Paste that path in File Explorer to see them. When you launch the executable beside old saves, it imports each slot that has neither a save nor a backup in that folder. Your old files stay where they are. Thereafter the Python and Windows versions save separately. To bring your progress to another PC, copy the save folder too.
+
+## Age of Beasts
+
+### A first hunt
+
+After the opening conversation, press **F2** in the field. At the Broken Gate, hold **Ctrl** to reach the smoking footprints. Press **E**, then **1** to follow Cinderwake. From an existing journey elsewhere, open **N** and press **Enter** on the first page to see the ranger's board.
+
+1. Follow the trail with **Ctrl**. Use **E** at each marker, including tunnels. Unlock sealed roads in the kingdom. On the road map, **Tab**, arrows and **Enter** pin a destination. **T** on the map restores the hunt pin.
+2. In the ambush, whittle the beast down until its crest shines gold. Get close and press **R** to break its armor. Follow the tracks and borrow a mount for the chase.
+3. Win the last fight and choose the beast's fate. Release it to protect an outpost, tame it for a combat ally or take its fang for extra damage. A damaged outpost needs one bar of metal. The board also lists Salt Widow, Thunderquill and The Lost Hour.
+
+### Real-time combat and travel
+
+The Wild Roads connect all 61 original destinations. **E** at a settlement takes you into its original scene for quests, conversations and turn-based encounters. **F2** returns to your departure point. The roads also have three hidden settlements of their own.
+
+| Control | On the Wild Roads |
+| --- | --- |
+| **Y** | Challenge a guardian in real time at a red diamond. Victory counts in the campaign. **1** finishes the fight and **2** offers mercy. |
+| **J**, **K**, **X** | Strike, cast with your class bonus or switch weapons. Blows restore Focus. Mix attacks to build rank and avoid counters. |
+| **Space**, **F** | Dash through an impact to regain breath, or face the attacker and tap **F** just before impact to parry. |
+| **R**, **C** | Grapple a beast or hook ring. Spend 40 charge on a joint strike with a traveling ally, tamed beast or party member. |
+| **Q**, **Backspace** | Drink a potion or flee. An Iron oath prevents retreat during a fight. |
+| **H**, **I**, **V** | Ride a mount, open your bag or switch to quiet roads to avoid automatic encounters. |
+| **B**, **P** | Pitch camp to rest, cook or hear a companion's story. Pause with **P**, then use **T** outside combat to save and return to the title. |
+
+Use the terrain. Drop a pillar near an enemy for a stun, ignite a grove with **K**, or cut a bridge to wipe out incoming projectiles. Staying close too long invites a reversal. Watch for wolves joining a fight. Your relationships can turn an ambush into a rescue.
+
+Open **N** and turn pages with the arrows. The field book keeps hunt progress, sketches, builds, treasure maps and a travel log. Use **L** beside wildlife or during combat to sketch it. On the build page, **1**, **2** and **3** cycle your element, talent and curse. A weapon takes a path after three qualifying victories. Duelist raises cut damage, Oracle strengthens spells and lowers their cost, and Keeper adds shield and healing.
+
+### Off the main road
+
+- **Hidden cities**. Pull the chain with **R** at the Minnow Pier waterfall, strike the cracked wall with **J** in Fellowship Dell and clear the Windcup climb to open the lift. A blizzard freezes the lake and a thunderstorm powers the lift early. Floods and sandstorms reveal other crossings.
+- **Sky trails**. Look for the trail at Clover Downs, Windcup Downs and Saltwind Bluffs. Move with **A/D** or the arrows. Press **Space** to jump or kick off a wall and hold it to glide. Use **R** to swing, then **Space** to launch. **Enter** retries and **Esc** leaves.
+- **Expeditions**. Walk with Miri, Ivo, Lo or Paz to their camp. Keep an eye on the wandering Road Eater. Unprotected outposts can fall while you are away.
+- **Ash echoes**. At the ranger's board, **5** posts a bounty and **6** toggles echoes of defeated guardians. Three hidden seals wake The Nameless in Fellowship Dell. Bring a shard and all three seals to the Drowned Bells for the Court of Ash.
+- **Endless descent**. Look southeast of the Broken Gate. Between floors, go left to heal, right for a riskier fight with triple prize money, or south to bank your gold. A defeat costs your unbanked gold.
+- **New Game ++**. The third journey changes encounters and opens another ferry story. Finish a hunt and bring the Night compass to Miri at the Broken Gate.
+
+### Trial Forge and Cataclysm
+
+Press **B** on the title screen for the Trial Forge. Use up and down to select a setting and left and right to change it. Pick a guardian, an optional second attacker, a hazard, pressure, starting phase and length. **Enter** starts the trial. Use **Esc** in the Forge to change weapons and lineage in the sparring hall. Three- and eight-boss runs carry health between victories and restore 35 HP after each win. Trials leave your adventure slots alone.
+
+In the campaign, choose **Cataclysm** under **F10** and **Boss patterns**. Repeated dashes draw delayed strikes. Lingering in a corner draws blasts. Save stamina for a perfect dodge. During a Last Howl on the roads, dash through the ring going out and coming back, or face its center and parry each pass.
+
+| Arena hazard | How to respond |
+| --- | --- |
+| Pinwheel | Cross a shrinking gap in the rotating rays or jump with **K**. |
+| Afterimage | Keep clear of the shadow following your last steps. |
+| Faults | Move away before the floor breaks. Jump over old cracks. |
+| Riptide | Counter the shifting pull indicated by the white arrow. |
+| Sky rafts | Stand on a moving raft or jump when the pulse hits. |
+| Riposte | Face the incoming lance and tap **F**, or leave its path. |
+
+## Tempest combat
+
+**Storm Run** starts with **T** then **R** from the title screen. Survive eight different bosses on a shared pool of 16 lives. Each hit costs one life. The second half of the loop is enraged. The next loop adds final-phase hazards and longer waves. Clean streaks, near misses and returned shots add to your score. **Esc** pauses and **Q** retires during a wave. Your record lives in preferences, separate from the three adventure slots.
+
+In campaign battles, open **F10** and use the arrows on **Boss patterns**. The automatic setting gives Adventurer the Classic patterns, Heroic the Fierce patterns and Nightmare the Tempest patterns. Choose Tempest or Cataclysm manually to keep your current character and raise the challenge. The independent Battle speed option goes up to 115%.
+
+| During a fight | What to try |
+| --- | --- |
+| Aim with **V** in the action menu | Cycle through two parts and the body. Part strikes also deal half damage to the body. Breaking the first part stops extra volleys and pursuit. Breaking the second stops extra gates and shockwaves. You gain shield and charge for each break. |
+| Dodge on **Fierce** or **Tempest** | Slip through the cyan gap or dash through a moving gate. Change direction after a volley lines up. Move away from the delayed markers along your path. A clean wave deals zero direct damage. Four or more hits hurt much more than on Classic. |
+| Take the offensive | Slash a marked object with **J**. Ice slows hazards, grass burns and a bridge clears several hazards. Dash through a gate and press **J** during the counter prompt. Graze missiles to earn charge and a spark every third close call. |
+| Launch with **C** | Spend two sparks once per fight on Skybound. Match the three **J**, **K** or **F** prompts and land with **Space**. Three successes bring a party member into the attack if available. Four stun the enemy. |
+| Combine skills | Cast two different skills in succession. Try Ember Bolt and Frost Nova to stun and expose a weak point. This works separately from the rune combinations. |
+| Decide the outcome | At the end of a main guardian fight or a Far Reach boss fight, **1** finishes the fight and **2** offers mercy. You can still try to resolve a dispute through conversation earlier. |
+
+## Roads and crossings
+
+- In the kingdom, open **Tab**, select a location with the arrows and press **R** to pin a walking route. Hold **Ctrl** to follow the gold trail, including turns around obstacles. Let go or steer to explore. **Enter** or a click travels to a previously secured destination. Locked doors still require their key or guardian.
+- The kingdom retains room transitions. Look for mint circles on the atlas. Eight arches connect the kingdom and the Far Reach. Use **E** by an arch to cross. The eastern end of Cairn Valley also meets Waycross.
+- Press **U** in the kingdom or valley to resume your last Far Reach position. **U** or **Esc** returns you from the Reach. Use **P** to pause there. **Tab** opens the regional map. Select a district and press **Enter** or click it to mark the center, or use the displayed **1-6** shortcut to mark an individual landmark. Hold **Ctrl** or the left shoulder button to follow the path. Press **E** on arrival.
+- Walk freely between the 15 districts. Follow the roads to bridges or cross the ice in winter. The climbing trail on Rook Peak unlocks the sky causeway. Visit the wing keeper on Kite Isles for a kite. **Space** takes flight or lands once you have wings. The manta in Corsair Sound or Nera can get you into Pearl Below.
+
+## The Far Reach
+
+Start at the two standards in Waycross. Choose Reed or Copper, then go north to the dragon in Ash Nest. The next story clue appears on the map. The three travelers share equipment. Change heroes at the Waycross fire. The Crown starts with shield, Nera with extra Focus and Kest with extra charge.
+
+| Destination | Who or what to look for |
+| --- | --- |
+| Thorn Keep | Invite a farmer or smith, raise the wall and defend your house. Upgrade the keep twice more to stop raids. Furnish the courtyard, rescue the settlement or drive out the raid captain. Your treatment of Rook affects the siege and the flight roost. |
+| Waycross and the Gull Inn | Track Sio, Kael, Orr and the trader by their initials on the map. The three witnesses travel during the day and gather at the inn at night. Honest answers can turn into friendship or romance. A lie may reach Vell first. |
+| Hearthfields and the Gull Inn | Draw water, time the seeds, wait eight seconds of field time and harvest at the east plot. Cook a meal for extra shield or press your luck at dice. |
+| Hollowdeep, Copper Ward and Caldera | Mine metal, temper an ingot, follow the mountain tunnel and roll a weapon trait at the master forge. Win three battles with that weapon to awaken it. Reforging resets its progress. |
+| Windcourse and Corsair Sound | Steer through five gates in the mounted race. Sink the three pirate ships to open Treasure Isle. Win the tournament and find the three shrines to unlock the Eclipse knight. |
+| Glassgarden | Feed an egg from Ash Nest three times. Diet affects the hatchling. Raise two breeds to use the breeding pool, choose an active companion, dress up the sanctuary or brew tonics. |
+| Pearl Below, Kite Isles and Copper Ward | Read the ledgers as Nera and ring the sky bell as Kest. Confront Vell. Return to the council at Thorn Keep. The four outcomes affect raids, trade or supplies after the vote. |
+| The Other Dawn | Challenge the endless spire, or enter a randomized rift and choose a blessing after each victory. A defeat ends the rift and strips its temporary bonuses. Permanent rewards and records remain. Iron rules still apply. A second timeline opens after the council. |
+
+**Guildmaster** unlocks the Tideglass weapon when you win all eight activities. Finish planting, mining, tempering, cooking, brewing, dice, racing and naval combat. Equip it in the bag. Press **J** on the upper notes and **F** on the lower notes as they cross the center. Completing a fight after using Skybound earns the Starfall medal and adds a star circlet at the Waycross stylist.
+
+## Cairn Valley and the silent bell
+
+Why did the flood bell make no sound when the river rose? The last boat had thirty seats. Thirty-one people made it to the pier. Find the passenger who went missing and decide whose account the kingdom will keep.
+
+The valley scrolls as you walk. Twelve doors lead to locations you can explore on foot. **Tab** shows routes, excavation coordinates and the next story lead. Choose a door with the arrows and **Enter**, or click it. You can mark a route on your first visit and warp back after you have explored the destination and learned waystones. **Esc** backs out of a room. **Z** returns to the kingdom and remembers your spot in the valley.
+
+| Where to go | Things to try |
+| --- | --- |
+| Wayfarer Guild | Meet Captain Arden, take contracts and return to collect the reward. Visit the lesson stand four times to learn **Left Shift** to leap walls, **Space** to glide over the ravine, swimming and waystones. Scout rank unlocks a second discipline. |
+| The White Hart and Undercity | Hear Moss and Niko tell their sides of the flood. Your replies can cost you a companion or set up an ambush. Open the canal for a bridge and a shortcut to the Abyss. |
+| Cairn Castle and Lark House | Choose a clinic or mill, recruit builders, restore three houses and help against night raids. Change your look, sleep until dawn or evolve your lineage at the mirror. |
+| Roads and riverbank | Find Pipit near the guild and take her message to Linn. Venn buys and sells ore during the day. Follow the moving coordinates on the map during deliveries. Visit the seasonal fair for a daily tonic. |
+| Hunter's Lodge and Museum of Rain | Borrow a trowel and find five gold crosses. Inspect the recovered objects at the museum. Look for the silver trail and track the Hart to uncover a hidden fight. |
+| The Listening Forge | Bring ore to strengthen a weapon, bind a rune or craft armor. Visit the lost swords with a twice-forged weapon to give it a voice. Only one weapon can awaken per journey. |
+| Wild Sanctuary | Tame a guardian after making peace or finishing a hunt. Play with it once a day or train with ore. A level-three companion assists every wave. Evolve a mount for more speed and a stronger lance. |
+| The Gauntlet and Endless Abyss | Try the five-fight rush, practice targeting the Shield Company, or descend into rearranged floors. Find both keys and challenge each keeper. Leaving ends the descent and keeps your record. |
+| Mirror Chapel | Relive the flood as young Sol. Read the museum clues, align three symbols and meet the voice beyond the mirror. Two endings are available on the first journey. A third requires New Game +, an earlier valley ending, all five finds and the Night Sun seal. |
+
+In the valley **P** pauses for saving, **I** opens the bag, **K** opens skills, **J** opens the journal, **V** opens the bestiary and **C** shows status. **H** calls your mount, **B** cycles mounts and **Q** uses a potion. Answers can be clicked or selected with number keys.
+
+### Combat additions
+
+- **X** cycles weapons. On a multi-beat attack, hit the first beat and then press **X** to link a second technique into a Crosscut. Repeating the same weapon can trigger aimed blasts.
+- **Q** changes your target in a group fight. Medics heal the leader. Sentries cut damage to the leader in half. Breaking an escort stuns the leader and builds charge.
+- **Z** spends 60 Crown Charge on three turns of Star Form once per fight. It boosts direct damage and fills your sparks. Saving to 100 still gives you Crown Burst.
+- **H** during a wave launches one charge if you rode into battle. Watch for the **J** counter prompt, shelter behind crates and dodge the falling stones when bosses enrage.
+- In the bag, **S** sorts by attack including forge bonuses. **A** switches crafted armor. Finish a three-piece set for regeneration, charge or an extra spark.
+
+## The Daybreak Isles
+
+A train has been arriving on the same morning for forty years. Its only passenger has grown up and would like to get off.
+
+**Start at the Broken Gate.** Walk to the red train on the right and press **E**. The return train is free. You can also walk south from Honeywood, Marigold Port or the Saffron Dunes. Existing journeys can visit immediately.
+
+- Talk to Conductor Otta and inspect the clock to the right of the station. Choose a number there to mark a guardian's trail. Each guardian holds a clock tooth. You can resolve their encounters in any order by fighting, listening or making promises. Their records appear in **J**.
+- After all six encounters, return to the clock. Select an answer and confirm with **Enter**. The decision lasts for this journey, changes the passengers on the train, and grants a battle bonus. Return to the six townspeople after finishing their quests to hear how life has changed. The Crown story remains open.
+- Press **Y** to open the field guide. Use the arrows or click a card, then press **Enter** to follow a trail. On the lower paths, press **E** near a flying bird to sketch it. Three species grant 6 starting shield, six give a skill point, nine grant an extra starting spark and all twelve unlock Dawn Chorus.
+- The first bird you sketch follows you. Use **Space** on a sketched bird in the guide to call it or send it home. Catch its floating feather during a dodge wave to gain the benefit shown on the card. Different birds can restore HP or Focus, slow time, clear missiles, boost shield or add Crown Charge.
+- The island bulletin shows four daily field events. Select a location, walk to its pennant and press **E**. Catch runaway letters or falling stars, run a signal relay or escort a flame. Each victory gives gold, a supply and a ticket. Spend a ticket with **E** at any of the four Ribbon Carnival stalls. Leaving a room ends the attempt. Retry for free until dawn.
+
+| Find | Reward | How to use it |
+| --- | --- | --- |
+| Otta at Daybreak Station | Kitewire | Match A and D as the rings close to expose a weakness. |
+| Toma at Tinker Rookery | Pipkin | Ride the beetle into battle to block the first arena hit. |
+| Indi at Cinnabar Kilns | Sunspoke | Press Space when the ray crosses each target to clear wisps and chill the enemy. |
+| Vio at Mosaic Strand | Extra health and elixirs | Gain 14 maximum HP and two full restores. |
+| Paz at Ribbon Carnival | Pendulum | Press Space at the center in both directions to slow the next wave. |
+| June at Meridian Square | Skill points and gold | Spend two points in the ability tree with K. |
+| Sketch all twelve birds | Dawn Chorus | Play the five notes with A, S and D to restore up to 12 HP. |
+
+## The Last Ferry
+
+Your mother's boat drifts home without her. A brass ticket with two holes in it lets you hear what the guardians are saying. Follow the sound of the bell inland to find Mara. For the opening scene, begin a new journey. Existing characters can read the story in **J** and pick up the investigation in **N**.
+
+- **E** starts a conversation with a quest giver, guide, companion or guardian friend. Use **R** for a private word with Vance or Captain Fenn. This leaves Vance's shop and Fenn's voyages on **E**.
+- Click a reply or press **1**, **2** or **3**. **Ask freely** uncovers a story without making a commitment. **Hearth** and **Oath** answers make a promise that lasts for this journey. Close with **Esc** or walk away in the field. Quests still start and pay out when you approach the giver and press **E**.
+- **T** opens a conversation during a campaign guardian's turn menu. You can also choose **Talk** under **9 Act**. It costs no turn. A Hearth answer reveals the helpful response in **6 Listen** and lets you miss one extra note. An Oath answer adds 25 Burst charge. Opening the same conversation again never stacks the reward.
+- **N** opens the ferry notebook. Follow its leads to compare what the witnesses say with the inscriptions. **Tab** opens your saved conversations and letters. Use the arrow keys to browse. **G** opens the endings gallery with hints, remembered epilogues and letters. **I** shows 24 pairs of townspeople and guardians. Give a promise to the person, talk to the guardian and give your answer there. The new **Offer peace** line depends on the promise you made in town. Confirm it to end the fight as friends.
+- Recruits at **Fellowship Dell** remember conversations elsewhere. Talk or give a gift with **E** and invite or rest with **R**. Reach bond three to hear something personal.
+
+Three Hearth replies grant 10 shield at the start of battle. Three Oath replies grant 25 starting Burst charge. You can earn both. Training, Echo Trials and event opponents do not grant story choices.
+
+## A Song for Cirrus
+
+Press **F** to visit Ember Camp. Speak to **Aeronaut Nia** on the north path with **E**. Her quest appears in **L** under *A Song for Cirrus*.
+
+Listen for three chimes in the Gilded Finch, Minnow Pier and Prism Quarry. You can ring them in any order, even before meeting Nia. When all three have sounded, a new road appears south of Fellowship Dell. Cross into Cloudsea and use the singing conch. Walk between the bells and press **E** to repeat the sequence of symbols above the pier. There is no time limit on the first song and sound is optional.
+
+Return to Nia for 60 gold and **Cirrus**, a skywhale who moves 42% faster than walking. While riding him, press **Space** once, then again as the first dash finishes. You can change direction between dashes. Both dashes recharge together. **H** mounts or dismounts and **B** cycles mounts.
+
+After the first song, the conch offers a new sequence each in-game dawn. Perform it for 45 gold and full Focus once per day.
+
+## Walk the western roads
+
+From the Broken Gate head west through Clover Downs, Windcup Downs and on to Rowan Cottage. There are two more ways in. Walk west from Roseapple Wood to the Gilded Finch, or head west from the Drowned Bells to Minnow Pier. You can also press **F** on the road to visit Ember Camp. Press **F** again while still in camp to return to your previous spot. Taking a trail or fast traveling out of camp ends that return trip.
+
+Move with **WASD** or the **arrows**. Approach a character or object and press **E**. **O** opens the Realm book. Choose a destination to mark a route, then follow the gold diamond to the exact spot. Selecting the same entry again clears the route. Use **Tab** on the road to travel back to a discovered safe place.
+
+| Place | Try this |
+|---|---|
+| Rowan Cottage | Walk to the paint tins, porch, front steps, barley, coop and dragon nest. Crops mature at dawn. Feed the rescued egg a fish on three different days. |
+| Ember Camp | Rest in the tent, advance time at the clock, tell a story at the fire, cook at the pot, craft at the anvil or visit the training master. Select a recipe by number or click. Walk away or press **Esc** to close the panel. |
+| Windcup Downs | Race from the striped arch with a mount. For the six-second practice sprint, press **E** at the southwest flag, the east flag and then the north flag. |
+| Gilded Finch | Play cards at the green table, ask the fiddler for a song, buy stew or listen to stories. |
+| Minnow Pier | Use the red rod for the derby, the white rod for ordinary fishing and the sign to check your records. **R** also enters the derby at any of the six original floats. |
+| Fellowship Dell | Meet unlocked companions at their posts. **E** talks or gives a gift. **R** invites a companion or lets them rest. Two can travel with you. |
+| Aster Keep | Supply the scaffold with 50 gold and two iron per stage. After three stages, press **E** twice at one charter to sign permanently. Meet the bounty hunter at his stall. |
+| Lion Arena | Fight three tournament bouts at the gate, hit the practice dummy or start an Echo Trial at the glowing crystal. **R** at the crystal resets your streak. |
+| Prism Quarry | Gather daily iron at the blue crystals, send the cart along the track and descend through the timber arch. |
+| Mask Alley | Borrow a disguise at the tailor’s stall. Practice opening the lock by pressing **E** when the pointer hits gold, then enter the heist through the vault door. |
+| Somnus Grove | Gather three stars for Focus and gold. Use the clock to reach dusk and walk up to the dream gate. |
+| Veil Belfry | Call a fallen spirit, examine the relic altar, or ring the bell at night after two voyages. |
+
+## Try the new combat first
+
+Run `python main.py` and press **T** on the title screen. The Sparring Hall gives you all 15 weapons and 30 guardians without using a campaign save. Press **C** to cycle through the four lineages. Left and Right change opponents, Up and Down change weapons, and **P** switches between normal and enraged patterns. **Enter** starts a duel. **Space** jumps directly into a dodge wave. **Esc** from the main battle menu returns to the hall.
+
+For a first duel, try the rusty blade against the Tide Mother. Press **1**, tap **Space** at both green marks, then watch for the parry meter. When the tide starts pulling you down, move out of the gold circles before the tentacles strike.
+
+### Attack and defend
+
+- **1** starts your equipped weapon's technique. Timing improves damage up to 2.12× and grants extra charge. **Esc** during a technique gives a quick, weaker hit.
+- Swords and Moonreap use timed beats. With the Guardian Axe, block with **F** and answer with **Space**. Use the arrow keys for Nightfang's sequence and the Ember Staff's rune. Steer the spear or bow with Left/Right or the mouse. Tap **Space** to thrust. Hold it and release in the green zone for the bow, maul and Crown Blade.
+- **2** opens skills, **3** defends, **4** uses supplies and **5** activates Crownburst with a full meter. Armor breaks after several direct hits, briefly staggering the opponent and increasing damage. Bosses call wisps that fire extra shots. Reflections, sweeping skills, Moonreap and area spells can clear them.
+- Watch for the short **F** parry before the enemy wave. A successful parry reduces any damage that gets through and adds Crown Charge. A stunned or evaded opponent skips the wave.
+- During the wave use **WASD** or **arrows** to move the hero. **Space** dashes through hazards. **F** reflects projectiles and counters sword lines. **J** cuts shots or webs. **K** jumps rings, ground blasts and lava. **Esc** pauses the wave. Gold outlines warn of danger. Gold stars grant charge.
+- The number of hits determines damage at the end of the wave. Taking zero hits earns 15 charge. A last-second dash slows time. Enraged bosses attack faster and resummon wisps.
+
+### Signature arts
+
+Precision strikes, parries, cuts, reflections, perfect dodges, stars and flawless waves build a chain and fill three sparks. Getting hit breaks the chain. You keep the sparks. Press **R** or click the lit meter during an enemy wave to spend three sparks on one art per wave. At a chain of six or more the Crown adds an echo strike and restores 8 Focus.
+
+| Lineage | Art | Effect |
+| --- | --- | --- |
+| Royal Vanguard | Bastion | Gain 16 shield and clear nearby shots and traps. |
+| Ember Arcanist | Firefall | Burn the guardian, deal damage and scatter the wisps. |
+| Shadowblade | Nightstep | Vanish for 1.4 seconds and make your next weapon strike critical. |
+| Dawn Chronist | Rewind | Erase the current wave's hits, heal and cleanse ailments. |
+
+The right panel previews HP and shield after the current wave's direct damage. Poison, burn and regeneration resolve separately. The Chronist has a longer parry window and slows hazards. Visit the master at Ember Camp to specialize in Focus recovery, an extra spark or stronger healing.
+
+### Other ways to win
+
+**6** listens to a guardian. **9** opens context-sensitive actions in campaign fights. Feed or tame the wolf, listen to a spirit, or offer a potion to a wounded guardian. A truce lets you withdraw, but a returning rival has stronger strikes. A purchase from Vance helps with the bandit.
+
+**7** casts runes. Combine two elements on separate turns in either order. An enemy special that hits can react with your first rune before you complete the pair.
+
+| Pair | Effect |
+|---|---|
+| Water + Lightning | Three chained strikes |
+| Fire + Wind | Fire tornado and four turns of burn |
+| Ice + Heavy | Shatter armor and stun |
+| Poison + Fire | Toxic explosion |
+| Water + Ice | Freeze and skip a wave |
+| Dark + Light | Eclipse restores half the damage as HP |
+
+**8** calls a party member. Each ally can help once per encounter. Two allies with bond level 2 can use Twin Oath, combining their powers with a bonus hit and stun.
+
+## The Realm book
+
+Press **O** while exploring. Change tabs with **Left/Right** or **Tab**. Select a row by number or click. Party and Relics manage your equipment and team. The other pages show routes and local news.
+
+| Page | Things to try |
+|---|---|
+| Party | Invite two of Wick, Ivy, Brokk, Sera, Rime, Mae, Briar and Ember. Each row lists the requirement. |
+| Bonds | Talk once a day or offer materials to deepen a friendship. |
+| Relics | Equip one of seven randomized relics. A second click removes it. Bloodletter spends HP on skills and runes. The Cursed Crown doubles direct damage but strengthens enemy attacks. |
+| Homestead | Paint and furnish your cottage, grow barley, raise a hen and feed the egg from the Ashen Throne on three separate days. |
+| Keep | Rebuild three stages and choose a permanent health or attack bonus. Wear a disguise, face a bounty hunter, revisit fallen spirits or seek a hidden bell at night after two voyages. |
+| Adventures | Race a mount, mine crystals, play guardian cards, enter a fishing derby or arena tournament, evade sentries and explore dream mazes. |
+| Road news | Find Courier Tavi, interact with a daily event, dig up marked treasure or visit the dancers at a Bellwick festival. |
+| More trails | Track Echo Trials, cooking, crafting, mastery, stories, catch records, sprint flags and lock practice. |
+
+Three friendships grant protection in battle. If fallen guardians outnumber friends by three, a bounty hunter pursues you in several settlements and fields. A disguise hides you. A boss victory brings a festival until dawn. Rebuilding the keep makes it permanent.
+
+In the Windcup, switch lanes with **Up/Down** and use **Space** to sprint. In the mines, walk into rock to spend a dig. Clear three floors for the Moonreap scythe. Use **Space** to wait in the heist. In the card game, match or beat the shown stat to win a trick. For the fishing derby, begin at a fishing location and land three fish totaling at least 2.4 kg.
+
+## The Southern Roads
+
+From the Broken Gate, go **west** to Clover Downs for your first mount. Talk to Pip, head south for a Roseapple and return. Go **east** to Bellwick to follow the lanterns to the coast, or **south** to cross Kingfisher Ford. The courtyard to the **north** leads into the original royal vault.
+
+- **Explore**. Walk through a marked exit to change scenes. Follow the gold diamond for the crown or a tracked tale. Hover over a place to see which keys or encounters open its red roads. Random door knockbacks have been removed.
+- **Travel**. Open the map with **Tab** and click a safe destination, or use the arrow keys and **Enter**. Places with guardians become safe when you befriend or defeat them. The secret treasury stays hidden until you resolve the crypt.
+- **Meet the locals**. Press **E** and walk away to close a conversation. Exclamation marks indicate quests and question marks indicate rewards. Items you find before talking to the quest giver count.
+- **Ride**. Pip's bay cob Bramble is the fastest. Keeper Reed's moon stag Lumen adds 12 starting shield. Ranger Tor's wolf Rime adds 25 starting Crown Charge. Mount bonuses apply when you ride into an encounter.
+- **Listen**. Choose **6** from the main battle menu. Read the clue and pick a response with **1** or **2**. Move between lanes with **A/D**, arrow keys or mouse clicks to catch notes on the gold line. Catch four of six notes, or six of eight against a boss. A failed attempt gives the guardian a turn. A successful accord earns the same XP, gold and passage as a fight. Come back to talk to your new friend.
+- **Decide when to finish**. After meeting the Crown Keeper, you can keep exploring. Press **E** at the Shattered Crown to preview your options. **Enter** confirms the selected answer. **Esc** lets you reconsider or return to the road.
+
+## The Bellflower Coast
+
+Go **south twice** from the Broken Gate, crossing the bridge at Kingfisher Ford. The shore runs west to east through the Drowned Bells, Honeywood, Marigold Port, Shipbreak Strand, Saffron Dunes and Cathedral Reef. Five roads lead north, so you can come back through Roseapple Wood, the ford, Lantern Fen, Heather Rise or Stormwatch.
+
+- Meet **Lark, Fenn, Sal and Mae**. Their four tales can be completed in any order. Each guardian can be fought or befriended. The last turn-in restores the Bellflower and awards 120 gold.
+- Return to **Captain Fenn** in Marigold Port and press **E**. Pick a route with **1–3**. Steer with the arrow keys or **WASD**. Press **Space** for a gust of speed. Collect the gold markers in any order and return to the green harbor. Whirlpool hits add three seconds to your time. **Esc** abandons the crossing.
+- Each first crossing earns gold, a skill point and a story. Finish all three for 15 extra maximum HP. Race your best times on repeat trips.
+- Visit the **Drowned Bells** after sailing. Each crossing brings a different villager home. Greet all three for **Skiff**, a giant tide pelican with a longer dash and 20 extra Focus on entering combat.
+
+## Life on the road
+
+A day takes four minutes in the active overworld. Menus, fights, fishing and sailing pause the clock. Rain increases harvests and fish weight. Press **E** near a sparkling patch for mint, berries, barley or iron. Supplies regrow at dawn.
+
+Press **F** to visit Ember Camp and walk up to the station you need. Time passes while you browse recipes.
+
+- **Rest** at the tent to restore health and Focus at dawn. The clock advances one phase. The campfire has six stories that unlock as you travel.
+- **Kitchen** prepares one meal for three battles. Choose extra shield, regeneration, Crown Charge or direct damage.
+- **Workshop** makes battle supplies and five permanent upgrades. The braided line widens your fishing net. The pack improves harvests. Boots shorten dash cooldown. The whetstone and lining boost attack and health.
+- **Mastery** offers three specializations per lineage at levels 1, 3 and 5. Change freely between unlocked choices.
+- **Catch book** at Minnow Pier records your heaviest catch of each species. Press **E** by a red float and **Space** to begin. Hold **Space**, **E** or the left mouse button to move the net right. Release to drift left. Follow the fish for a catch. Each of the six spots has one fish at dawn and day, another at dusk and night.
+- **Echo Trials** at Lion Arena replay guardians you have resolved. Fight or listen. Each fifth round is a boss. Beating your best round earns bonus XP and gold. A new fifth-round milestone also earns a skill point. **Esc** at the main action menu ends the streak. Losing returns you to the arena with 1 HP. Your record and world choices survive, and used supplies stay spent.
+
+## The Star Bridge
+
+Talk to **Stargazer Sera** at the Broken Gate to begin *A Tail of Two Stars*. The first mirror stands across the carpet from Sera. The second is at Kingfisher Ford. For the third, resolve the Book Slime encounter and go north through the Astral Observatory to **Starfall Terrace**.
+
+Press **E** near a mirror. Guide a single beam through every star and into the gold ring. Click a mirror or press its number to rotate it. Arrow keys select a mirror and **Space** turns it. **H** suggests a move, **R** resets that board, and **Esc** saves and leaves. You can solve the three boards in any order.
+
+Once all three mirrors shine, go west from the terrace to **Skyroot Haven**. Meet **Wick** beneath the tree and return to Sera for a skill point. Wick follows alongside your mount. Once per battle, he can rescue you from a fatal blow, clear burn and poison, and restore a quarter of your maximum health.
+
+Check **Tab** for Wick's trails. Approach each golden spark and press **E** to recover a comet shard. Collect all three to restore your Focus and permanently raise its maximum by 15.
+
+## Run from source or build a new executable
+
+For development, install Pygame if needed. Tested with Python 3.11 and Pygame 2.6.1.
 
 ```powershell
 pip install pygame
 ```
 
-Start the game:
+Start the game from this folder.
 
 ```powershell
 python main.py
 ```
 
+On 64-bit Windows you can build your own single-file release. Run these commands from the source folder. This build was tested with Python 3.11.9, Pygame 2.6.1 and PyInstaller 6.22.3.
+
+~~~powershell
+python -m pip install pygame==2.6.1 pyinstaller==6.22.3
+python -B build_windows.py
+Start-Process -FilePath .\build\release\Crownbearer.exe -ArgumentList '--self-test' -WindowStyle Hidden -Wait -PassThru | Select-Object ExitCode
+~~~
+
+Use the executable in `build\release`. The optional self-test runs with an isolated profile, dummy audio and a headless display. Exit code 0 means it reached the title, loaded music, checked any adjacent first slot, saved and restored a guild visit and a Far Reach decision, restored a hunt on the Wild Roads, entered a real-time ambush and a squad battle, and started both Storm Run and a Trial Forge challenge.
+
 ## Controls
 
+- On the title screen, **1–3** choose a save slot. **Enter** continues or begins a journey. **N** starts a fresh one. At lineage selection **1–4** choose a class and **Left/Right** change difficulty.
+- In the field **F** visits Ember Camp. In combat **F** or a click on the meter while the pointer is green parries the attack for roughly one third damage and 15 Crown Charge.
+
+- **L** opens Roadside Tales. Use Up/Down and Enter or click a quest to track it. Select it again to clear the route.
+- **H** calls or dismisses your mount. **B** changes companions.
 - **WASD** or **Arrow Keys**: Move
 - **SPACE** or **Left Shift**: Dash (with cooldown, afterimage trail, and crate smashing)
 - **E**: Collect items, open chests, smash crates, talk to NPCs, read lore tablets, and use shrines/fountains
 - **Q**: Use a Health Potion outside of battle
 - **G**: Cycle through your owned accessories
 - **K**: Open the Ability Tree (click nodes or press **1-8** to learn/upgrade)
-- **I**: Open Inventory & Arsenal (click or press **1-9** to switch weapons, click or **G** for accessories, **U** for Potion, **T** for Tonic)
+- **I**: Open Inventory & Arsenal (click or press **1-9 / 0** to switch weapons, **Tab** for the next page, click or **G** for accessories, **U** for Potion, **T** for Tonic)
 - **C**: Open Character Status & Run Statistics
-- **J**: Open Royal Chronicle & Achievements (**TAB** to switch tabs)
+- **J** opens the Royal Chronicle. Use **Up/Down** or **Page Up/Page Down** to revisit chapters, inscriptions and stories. **Tab** shows achievements.
 - **V**: Open Monster Bestiary
-- **TAB**: Toggle full World Map overlay
+- **TAB** opens or closes the world map and pauses movement.
 - **M**: Mute / Unmute sound effects and music
 - **1-4** (or **Mouse Click**): Choose battle actions (Attack, Skills, Defend, Items)
 - **5** or **SPACE** (in battle at 100% Crown Charge): Unleash **CROWNBURST** ultimate
@@ -36,15 +361,14 @@ python main.py
 - **1-6** (or **Mouse Click**): Choose battle items
 - **1-9 / 0** (or **Mouse Click**): Buy items in the shop
 - **ENTER** or **SPACE**: Continue story panels / embark
-- **ESC**: Pause menu (Save, Bestiary, Chronicle, Music toggle, Title, Quit) or close modals
-- **R**: Start a new journey after winning or losing
+- **Esc** closes a menu or pauses the game. While paused, **S** saves, **T** saves and returns to the title, **Q** saves and quits, and **B** toggles music.
+- **Enter** retries the last save after a loss. **R** starts a new journey after winning or losing.
 
 ## Features
 
-- **3 Playable Lineages & 3 Difficulty Modes**: Choose between **Royal Vanguard**, **Ember Arcanist**, or **Shadowblade**. Each class has unique stats, a starting skill, cloak/armor colors, and a combat passive. Play on **Adventurer** (0.95 HP / 0.90 ATK, 12% door detection), **Heroic** (1.30 HP / 1.25 ATK, +25% rewards, 18% door detection), or **Nightmare** (1.75 HP / 1.60 ATK, +60% rewards, 26% door detection). Enemies also scale with your level.
-- **18 Hand-Crafted Procedural Rooms**: The main path runs from The Broken Gate to The Crown Sanctum. Side rooms include The Astral Observatory, The Dwarven Forge, The Blighted Hollow, Moonlit Conservatory, The Smugglers' Camp, The Forgotten Barrows, The Glacier Caverns, The Molten Depths, and the secret **Sunken Treasury** (`vault`). Every room has themed floors, obstacles, dynamic torches, and glowing portal doors.
-- **17 Enemies, Mini-Bosses & Bosses**: Each foe has its own sprite, attack pattern, skill, and intent telegraph. Stronger foes inflict debuffs such as Burn, Poison, Weaken, and Chill. Enemies include the Cinder Rat, Book Slime, Starlight Golem, Royal Guard, Slag Gargoyle, Fang Wolf, Spore Stalker, Oathbound Shade, Moonlight Weaver, Bone Knight, Bandit Brute, Barrow Wight, and Frost Revenant. Bosses are the Vault Mimic, Ash Wyrm, Magma Serpent, and Crown Keeper, with a 2-phase boss enrage.
-- **Door Detection Trap**: After you enter a room, the door may detect you. The chance is 12% on Adventurer, 18% on Heroic, and 26% on Nightmare, plus 7% if the room still has a living guardian. You get a 1-second grace period to step away from the door first. The entrance is safe. On detection, a message and toast show, and the door's ward hurls you back into the previous room near its door. Each arrival rolls only once, so detection cannot loop.
+- **Four lineages and three difficulty modes** let you choose the **Royal Vanguard**, **Ember Arcanist**, **Shadowblade** or **Dawn Chronist**. Each class has unique stats, a starting skill, cloak/armor colors, and a combat passive. Play on **Adventurer** (0.95 HP / 0.90 ATK), **Heroic** (1.30 HP / 1.25 ATK, +25% rewards), or **Nightmare** (1.75 HP / 1.60 ATK, +60% rewards). Enemies also scale with your level.
+- **The original 18 rooms**. The main path runs from The Broken Gate to The Crown Sanctum. Side rooms include The Astral Observatory, The Dwarven Forge, The Blighted Hollow, Moonlit Conservatory, The Smugglers' Camp, The Forgotten Barrows, The Glacier Caverns, The Molten Depths, and the secret **Sunken Treasury** (`vault`). Every room has themed floors, obstacles, dynamic torches, and glowing portal doors.
+- **30 guardians** include the Paper Kitsune, Honeyback, Glasshorn, Lantern Kelpie, Signal Mantis and Hour Heron. The trails and coast add the Fen Skitter, Rime Skitter, Storm Roc, Brass Sentinel, Hull Hermit, Sun Moth and Tide Mother. Each foe has its own sprite, attack pattern, skill, and intent telegraph. Stronger foes inflict debuffs such as Burn, Poison, Weaken, and Chill. Enemies include the Cinder Rat, Book Slime, Starlight Golem, Royal Guard, Slag Gargoyle, Fang Wolf, Spore Stalker, Oathbound Shade, Moonlight Weaver, Bone Knight, Bandit Brute, Barrow Wight, and Frost Revenant. Bosses include the Storm Roc, Tide Mother, Vault Mimic, Ash Wyrm, Magma Serpent and Crown Keeper. They enrage in their second phase.
 - **Animated Battle Arena & Crownburst**: Hero and monster sprites face off with attack lunges, particle bursts, hit flashes, screen shake, and enemy intent telegraphs. Battle effects include Burn, Stun, Vulnerable, Chill, Poison, Weaken, Regen, Shield, and Guard. The **Crownburst** ultimate unlocks at 100% Crown Charge.
 - **8 Learnable Skills**: Spend Skill Points in the Ability Tree. Skills have prerequisites and 3 upgrade levels each:
   - **Power Strike** (15 MP): Heavy strike with a 40% Stun chance.
@@ -55,9 +379,39 @@ python main.py
   - **Shadow Step** (28 MP, needs Whirlwind): Guaranteed Crit and automatic Evade.
   - **Solar Flash** (30 MP, needs Ember Bolt): Radiant damage, Burn x3, heal 20% HP, and +10 Shield.
   - **Frost Nova** (26 MP, needs Guardian Oath): Frost damage, 60% Stun chance, and Chill.
-- **9 Weapons & 8 Accessories**: Collect weapons such as the Hunter's Bow, Ember Staff, Frostbite Spear, Guardian Axe, Forgebreaker Maul, Crown Blade, Glacier Edge, and Nightfang Dagger. Each weapon has a unique combat perk. Accessories such as the Iron Signet, Starlight Lens, Moonblossom Ring, Dragonheart Talisman, Cutthroat Bandana, Barrow Amulet, and Glacier Pendant add stats, starting shields, or regeneration. Equip accessories from the Inventory screen or with **G**.
+- **15 weapons and eight accessories** include weapons such as the Hunter's Bow, Ember Staff, Frostbite Spear, Guardian Axe, Forgebreaker Maul, Crown Blade, Glacier Edge, and Nightfang Dagger. Each weapon has a unique combat perk. Accessories such as the Iron Signet, Starlight Lens, Moonblossom Ring, Dragonheart Talisman, Cutthroat Bandana, Barrow Amulet, and Glacier Pendant add stats, starting shields, or regeneration. Equip accessories from the Inventory screen or with **G**.
 - **6 Battle & Field Consumables**: Health Potion, Focus Tonic, Firebomb, Frost Flask, Iron Ward Scroll, and Elixir of Dawn. Use potions and tonics in the field, and all six items in battle from the ITEMS menu.
 - **Gold Economy & Merchant Vance**: Smash crates and urns, open guarded treasure chests, and defeat monsters to earn Gold. Merchant Vance at The Broken Gate sells 10 items: potions, tonics, battle items, and permanent upgrades (+2 ATK, +15 Max HP, +20 Max Focus, +5% Crit).
-- **NPCs & 5 Side Quests**: Talk to Archivist Lyra, Master Smith Brokk, Sister Elara, Smuggler Mira, and Seer Orin. Each gives a side quest. Complete them for Gold, XP, Skill Points, rare items, and weapons.
-- **Monster Bestiary, Achievements & Auto-Save**: Unlock 16 achievements with live toast popups. Browse the illustrated Bestiary (**V**), track 19 lore and story chapters (**J**), explore via the live Minimap / **TAB** World Map, and resume anytime via `savegame.json`.
+- **23 side quests** take you across the railway islands and the old kingdom. Help Pip, Mayor Ada, Keeper Reed, Miller Nell, Ranger Tor, Scout Ivy, Stargazer Sera, Aeronaut Nia and the Bellflower crew. Light coastal signals, recover winter mail and wake the antler stones.
+- **Bestiary, achievements and autosave** let you track progress across 27 achievements with live toast popups. Browse the illustrated Bestiary (**V**), reread lore and stories (**J**), explore via the live Minimap / **TAB** World Map, and resume anytime via `savegame.json`.
 - **Procedural Audio Engine**: Synthesized sound effects and 4 adaptive background synth tracks (`title`, `explore`, `battle`, `boss`) with vibrato, detuned pads, bells, choir, harmony, ping-pong echo, and click-free loop fades. The game needs no external audio files.
+
+
+## Endings and saves
+
+**Permadeath is optional and off by default.** Press **P** during lineage selection to enable it for a new journey. A fatal campaign defeat seals that slot, including defeats in Realm challenges. Practice and Echo Trials are exempt. Sealed saves remain on disk and cannot be continued. A new journey can replace a sealed slot when all slots are full.
+
+The same final answer can have different consequences depending on who remembers your promises. Visit at least 29 places and complete 12 side quests for S rank. After winning, press **C** to keep exploring. Look for the lanterns and speak to Mara at the Broken Gate. Check **N**, then **Tab** for a letter. Return to the Crown to give another answer without undoing earlier promises.
+
+<details>
+<summary>How to reach the five endings</summary>
+
+| Final choice | Requirement | Ending |
+| --- | --- | --- |
+| Take the watch | Fewer than three Oaths | The Iron Crown |
+| Take the watch | Three or more Oaths | The Dawn Watch |
+| Cut the rope | Fewer than three Hearth promises | Low Water |
+| Cut the rope | Three or more Hearth promises | A Hundred Windows |
+| Sing the lost verse | All three clues, at least one reply of each kind and at least one guardian friend | The Last Ferry |
+
+For the clues, ask Lyra, Brokk and Elara about the past. Other witnesses can give the same evidence. You can also inspect the Archivist's Journal in the library, the King's Epitaph in the crypt and the Conservatory Plaque in the garden. The fifth ending still needs a living guardian on your side.
+
+</details>
+
+**P** on the victory screen starts **New Game +** in a free slot. Keep your lineage, difficulty, stats, experience, skills, mastery, equipment, permanent tools and your list of discovered endings. Guardians grow stronger each cycle. The map, quests, supplies, mounts and relationships start fresh.
+
+When running from Python, slot 1 uses the original `savegame.json` next to `main.py`. Slots 2 and 3 use `savegame-2.json` and `savegame-3.json`. Older saves gain the new areas and activities automatically. Starting a fresh journey uses an empty slot when available. With all three full, the game asks before replacing the selected adventure. New Game + always needs an empty slot.
+
+Run `python -B test_journey.py` for headless checks of routes, collision reachability, quests, attack patterns, weapons, spells, relics, practice isolation, side activities, mirror puzzles, companions, fishing, camp upgrades, sailing, save migration, permadeath, New Game +, dialogue, peace offers, the ferry notebook, both island epilogues, bird abilities, daily events and all five Crown endings. The checks also cover Cairn travel, the three valley endings, the sisters, the gauntlet, the Abyss, the silver hunt, hidden seals, equipment, keyboard remapping, simulated controller input and backup recovery. The Wild Roads checks cover all 64 areas, all 30 real-time guardian outcomes, hunts, weather crossings, climbing, weapon paths, dungeon saves, the Trial Forge, Last Howl and the six arena hazards. Tests use temporary saves and dummy SDL drivers.
+
+The Tempest checks cover all 178 directed kingdom crossings, Far Reach landmarks, all four council outcomes, activity rewards, a rift defeat and reload, all eight breakable guardians, simulated dodging and Storm Run save isolation.
