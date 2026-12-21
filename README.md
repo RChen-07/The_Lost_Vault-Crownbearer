@@ -1,8 +1,13 @@
 # The Lost Vault: Crownbearer
 
-**[Download Crownbearer for Windows](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · Age of Beasts · 64-bit · 19.7 MB
+**[Download Crownbearer.exe for Windows](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 64-bit · 19.7 MB · Offline
 
-Double-click `Crownbearer.exe` to play. No installation is required, and the game runs offline.
+> [!WARNING]
+> **This Windows build is unsigned.** Windows may show “Unknown publisher” or a [Microsoft Defender SmartScreen warning](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). Download from this repository and check the file before you run it.
+
+Double-click `Crownbearer.exe`. On first launch, **Begin Journey** appears above three empty slots. Press **Enter** to choose your hero or **F1** for six hands-on lessons. The game includes no saved characters, unlocked endings, achievements or high scores from previous players.
+
+This update adds a separate Windows save folder, resizable windows, clearer map labels and a more readable inventory. It also fixes clicks passing through menus, inconsistent walking speed and incorrect save confirmations. Look for suggested levels near guardians and try the new fishing movements in First Steps.
 
 **Age of Beasts** connects the kingdom's 61 destinations with a scrolling road map, adds three hidden settlements and lets you face all 30 guardians in real time. The original scenes, quest lines, turn-based battles, Cairn Valley and Far Reach are still available.
 
@@ -10,16 +15,66 @@ For a boss challenge right away, press **B** at the title. For your first hunt, 
 
 ## Play on Windows
 
-If the download doesn't start, open [Crownbearer.exe](./Crownbearer.exe) on GitHub and select **Download raw file**. If you have the ZIP, extract it first.
+If the download doesn't start, open [Crownbearer.exe](./Crownbearer.exe) on GitHub and choose **Download raw file**. If you have a ZIP, extract it first. The executable includes Python, Pygame, the artwork and all four music tracks. No installation is required.
 
-The executable includes Python, Pygame, the artwork and all four music tracks. The build is unsigned, so Windows may show a publisher warning.
+<details>
+<summary>Verify the Windows download with SHA-256</summary>
+
+Open PowerShell in the folder containing the game and run this command.
+
+~~~powershell
+(Get-FileHash -Algorithm SHA256 -LiteralPath .\Crownbearer.exe).Hash
+~~~
+
+The expected SHA-256 for this build is `A8A756989BFDC302266BC5AF3656FA7EEB8F176A10E9A12EB44A365CC2658816`.
+
+If the values differ, leave the file closed and check that you downloaded the same version. A matching checksum confirms that the file matches this release. It does not verify the publisher's identity.
+
+</details>
 
 1. Press **Enter** to continue or start. **1–3** select a slot and **N** starts a new journey. Choose a lineage and press **Enter**. Finish the opening conversation.
 2. Walk with **WASD** or the arrow keys and use **E** to interact. Press **Z** on the field to visit Cairn Valley. The guild door is directly north. Press **T** on the title screen for practice battles that leave your campaign alone.
-3. Press **F10** for display size, control bindings, combat speed, assisted timing, contrast and reduced flashes. **F11** toggles fullscreen. **M** mutes the game. The default controls below also appear in game after rebinding.
+3. Press **F10** for display size, control bindings, combat speed, assisted timing, contrast and reduced flashes. **F11** toggles fullscreen. **M** mutes the game. Drag a window edge to resize. The picture keeps its shape, and clicks in the black bars are ignored. This guide uses the default keys. The main field and battle controls show your new keys when you rebind them.
 4. To try a gamepad, use the left stick or D-pad, **A** to interact or confirm and **B** to go back. **Back / Select** opens a grid of commands, including numbers for multiple-choice replies. In dodge waves try **A** to dash, **X** to slash, **Y** to jump, and the shoulder buttons for reflect and arts. Controller layouts can vary.
 
-**Keep your progress.** The executable stores the three slots, backups and preferences under `%LOCALAPPDATA%\Crownbearer`. Paste that path in File Explorer to see them. When you launch the executable beside old saves, it imports each slot that has neither a save nor a backup in that folder. Your old files stay where they are. Thereafter the Python and Windows versions save separately. To bring your progress to another PC, copy the save folder too.
+## Saves and play history
+
+The first launch of this Windows build starts a new profile, even if an older version has saves on the same PC. The game ignores save files beside the executable. Once you start playing, your new saves, backups, settings and Storm Run record persist across launches.
+
+- **Find your new saves.** Paste `%LOCALAPPDATA%\Crownbearer\Adventures` into File Explorer. Copies of this build under the same Windows account share this folder.
+- **Share the game.** Send just `Crownbearer.exe` and this README. The save folder stays on your PC.
+- **Bring back an older journey if you want it.** Close the game. Earlier Windows saves remain in `%LOCALAPPDATA%\Crownbearer`. For an empty slot, copy its `savegame.json`, `savegame-2.json` or `savegame-3.json` and matching `.bak` file, if present, into `Adventures`. Keep the originals and skip any files that already exist. Reopen the game and select that slot.
+
+## Using your bag
+
+Press **I** while exploring. Use **Left** and **Right** to browse weapons or **Tab** for the next page. Equip a weapon with its number key. **S** sorts by damage, including upgrades. For a large collection, use **Page Up** and **Page Down** to browse keys and relics, or click the page indicator.
+
+Press **G** to cycle accessories. Switching between accessories can change your maximum health and focus. It won't refill them. The message below the bag shows how much a potion or tonic restores. Look in the same place for purchase and skill upgrade results.
+
+## Choosing a fight
+
+- **F3** finds an undefeated guardian you can reach in the kingdom or on the Wild Roads. It looks for a fight at or below your level first and warns you if only tougher targets remain. Hold **Ctrl** to follow the marked route. You can also click **Find a fight** on either **Tab** map.
+- **Check the suggested level** above the guardian or on the map. For example, on a first Heroic journey the Cinder Rat is suggested for level 1 and the Ash Wyrm for level 10. These are estimates. You can take on either fight as soon as you reach it. Difficulty, boss settings and New Game + can change the estimate. The separate risk label accounts for your current level, weapon and health.
+- **V** in the kingdom opens the bestiary to the local guardian. Check its attack, rewards and dodge tip before touching it. On the Wild Roads, press **Y** to challenge the guardian. The hunt board and field book list suggested levels for the four hunts.
+- **Look before accepting a challenge.** Cairn Valley and Far Reach prompts show estimates for nearby fights. Far Reach dialogue choices that start a duel also show the risk. A new rift draws its first guardian at random when you enter.
+- **Prepare for tougher fights.** Nearby kingdom guardians can prompt you to heal, spend skill points or check a stronger weapon you already own. Open your bag with **I** and press **S** to sort weapons by damage including upgrades.
+- **After a defeat**, check the tip below your results. Use **F1** to practice defense and **Esc** to return to those results. **Enter** continues from the last playable save when available. Iron Oath rules still apply. If the rangers rescue you on the Wild Roads, watch for a reminder of the foe and how to defend yourself.
+- **To quit**, press **Esc** on the field, at the title or on a results screen. Choose **Save & quit** or **Quit game** with the mouse or arrow keys and **Enter**. Pressing **Esc** again goes back. You can also close the game window.
+
+## First Steps
+
+Select **First Steps** on the title screen or press **F1** in the prologue or while exploring. Pick a lesson with the mouse, or use **Page Up** and **Page Down** to switch. **Backspace** retries a lesson. **Enter** advances after you finish. **Esc** or **F1** returns to the screen you left. Practice pauses your adventure and leaves your inventory, saves and records alone.
+
+| Lesson | What to try |
+| --- | --- |
+| Meet Vance | Walk into the merchant's circle and press **E** to talk. |
+| Find a route | Open the kingdom map with **Tab**, select Kingfisher Ford with **Down**, pin it with **R** and hold **Ctrl** to walk. |
+| Twin Cut | Choose **1** to attack. Tap **Space** as the gold bar crosses each green band. Missed beats repeat automatically. |
+| Defend | Press **Space** to dodge the first ember, then **F** to reflect the next one. Watch the green ring. |
+| Wild Roads | Use **F2** and **Y**, grapple with **R**, strike with **J**, cast with **K**, then offer mercy with **2**. |
+| Fishing | Hold **Space** or the mouse to move the net right. Release to drift left. Your first practice fish swims slowly and has no time limit. |
+
+**At a fishing spot**, press **F1** to pause a cast or derby and jump straight to Fenn's lesson. Return to the same fish with the same time left. Real catches have a 12-second limit. Each cast mixes glides, bursts, pauses, feints, turns and zigzags. Watch the direction arrows before the fish accelerates. Different species favor different moves. Craft a braided line at a workshop to widen the net.
 
 ## Age of Beasts
 
@@ -60,7 +115,7 @@ Open **N** and turn pages with the arrows. The field book keeps hunt progress, s
 
 ### Trial Forge and Cataclysm
 
-Press **B** on the title screen for the Trial Forge. Use up and down to select a setting and left and right to change it. Pick a guardian, an optional second attacker, a hazard, pressure, starting phase and length. **Enter** starts the trial. Use **Esc** in the Forge to change weapons and lineage in the sparring hall. Three- and eight-boss runs carry health between victories and restore 35 HP after each win. Trials leave your adventure slots alone.
+Press **B** on the title screen for the Trial Forge. Click the arrows beside a setting, or use **Up** and **Down** to select it and **Left** and **Right** to change it. Pick a guardian, an optional second attacker, a hazard, pressure, starting phase and length. **Enter** starts the trial. Use **Esc** in the Forge to change weapons and lineage in the sparring hall. Three- and eight-boss runs carry health between victories and restore 35 HP after each win. Trials leave your adventure slots alone.
 
 In the campaign, choose **Cataclysm** under **F10** and **Boss patterns**. Repeated dashes draw delayed strikes. Lingering in a corner draws blasts. Save stamina for a perfect dodge. During a Last Howl on the roads, dash through the ring going out and coming back, or face its center and parry each pass.
 
@@ -207,7 +262,7 @@ Move with **WASD** or the **arrows**. Approach a character or object and press *
 
 ## Try the new combat first
 
-Run `python main.py` and press **T** on the title screen. The Sparring Hall gives you all 15 weapons and 30 guardians without using a campaign save. Press **C** to cycle through the four lineages. Left and Right change opponents, Up and Down change weapons, and **P** switches between normal and enraged patterns. **Enter** starts a duel. **Space** jumps directly into a dodge wave. **Esc** from the main battle menu returns to the hall.
+Press **T** on the title screen. The Sparring Hall gives you all 15 weapons and 30 guardians without using a campaign save. Press **C** to cycle through the four lineages. Left and Right change opponents, Up and Down change weapons, and **P** switches between normal and enraged patterns. **Enter** starts a duel. **Space** jumps directly into a dodge wave. **Esc** from the main battle menu returns to the hall.
 
 For a first duel, try the rusty blade against the Tide Mother. Press **1**, tap **Space** at both green marks, then watch for the parry meter. When the tide starts pulling you down, move out of the gold circles before the tentacles strike.
 
@@ -312,9 +367,11 @@ Once all three mirrors shine, go west from the terrace to **Skyroot Haven**. Mee
 
 Check **Tab** for Wick's trails. Approach each golden spark and press **E** to recover a comet shard. Collect all three to restore your Focus and permanently raise its maximum by 15.
 
-## Run from source or build a new executable
+## Running from the complete source
 
-For development, install Pygame if needed. Tested with Python 3.11 and Pygame 2.6.1.
+The Windows download above contains the latest game. This release updates the executable and player guide only. The Python files on GitHub are from an earlier version. Building and testing this version requires the complete development folder, including `build_windows.py` and `test_journey.py`.
+
+If you have that folder, install Pygame if needed. Tested with Python 3.11 and Pygame 2.6.1.
 
 ```powershell
 pip install pygame
@@ -334,7 +391,7 @@ python -B build_windows.py
 Start-Process -FilePath .\build\release\Crownbearer.exe -ArgumentList '--self-test' -WindowStyle Hidden -Wait -PassThru | Select-Object ExitCode
 ~~~
 
-Use the executable in `build\release`. The optional self-test runs with an isolated profile, dummy audio and a headless display. Exit code 0 means it reached the title, loaded music, checked any adjacent first slot, saved and restored a guild visit and a Far Reach decision, restored a hunt on the Wild Roads, entered a real-time ambush and a squad battle, and started both Storm Run and a Trial Forge challenge.
+Use the executable in `build\release`. The build packages only the four named tracks from the music folder and checks the final archive for player files. The optional self-test runs with an isolated profile, dummy audio and a headless display. Exit code 0 means it reached the title, loaded music, verified three empty slots and a zero Storm Run record, saved and restored a guild visit and a Far Reach decision, restored a hunt on the Wild Roads, entered a real-time ambush and a squad battle, started both Storm Run and a Trial Forge challenge, practiced with Vance and Fenn, resumed a derby, landed a fish, marked a reachable guardian, opened practice after defeat and checked the quit menu.
 
 ## Controls
 
@@ -361,7 +418,8 @@ Use the executable in `build\release`. The optional self-test runs with an isola
 - **1-6** (or **Mouse Click**): Choose battle items
 - **1-9 / 0** (or **Mouse Click**): Buy items in the shop
 - **ENTER** or **SPACE**: Continue story panels / embark
-- **Esc** closes a menu or pauses the game. While paused, **S** saves, **T** saves and returns to the title, **Q** saves and quits, and **B** toggles music.
+- **Esc** closes a menu or pauses the game. While paused, **S** saves, **T** saves and returns to the title, and **B** toggles music.
+- **Leaving the game**. Open the menu with **Esc** on the title, defeat or victory screen and select **Quit game**. In the kingdom or while exploring the Wild Roads, select **Save & quit** from the Esc menu. Click a choice or use the arrows and Enter. Esc again goes back. Quitting after defeat preserves the last save.
 - **Enter** retries the last save after a loss. **R** starts a new journey after winning or losing.
 
 ## Features
@@ -412,6 +470,6 @@ For the clues, ask Lyra, Brokk and Elara about the past. Other witnesses can giv
 
 When running from Python, slot 1 uses the original `savegame.json` next to `main.py`. Slots 2 and 3 use `savegame-2.json` and `savegame-3.json`. Older saves gain the new areas and activities automatically. Starting a fresh journey uses an empty slot when available. With all three full, the game asks before replacing the selected adventure. New Game + always needs an empty slot.
 
-Run `python -B test_journey.py` for headless checks of routes, collision reachability, quests, attack patterns, weapons, spells, relics, practice isolation, side activities, mirror puzzles, companions, fishing, camp upgrades, sailing, save migration, permadeath, New Game +, dialogue, peace offers, the ferry notebook, both island epilogues, bird abilities, daily events and all five Crown endings. The checks also cover Cairn travel, the three valley endings, the sisters, the gauntlet, the Abyss, the silver hunt, hidden seals, equipment, keyboard remapping, simulated controller input and backup recovery. The Wild Roads checks cover all 64 areas, all 30 real-time guardian outcomes, hunts, weather crossings, climbing, weapon paths, dungeon saves, the Trial Forge, Last Howl and the six arena hazards. Tests use temporary saves and dummy SDL drivers.
+With the complete source, run `python -B test_journey.py` for headless checks of routes, collision reachability, quests, attack patterns, weapons, spells, relics, practice isolation, side activities, mirror puzzles, companions, fishing, camp upgrades, sailing, save migration, permadeath, New Game +, dialogue, peace offers, the ferry notebook, both island epilogues, bird abilities, daily events and all five Crown endings. The checks also cover Cairn travel, the three valley endings, the sisters, the gauntlet, the Abyss, the silver hunt, hidden seals, equipment, keyboard remapping, simulated controller input and backup recovery. First Steps tests cover six lessons, returning to a paused derby, new accounts and fishing movement across frame rates. The Wild Roads checks cover all 64 areas, all 30 real-time guardian outcomes, hunts, weather crossings, climbing, weapon paths, dungeon saves, the Trial Forge, Last Howl and the six arena hazards. The tests also cover suggested levels, route finding, repeated Esc presses after defeat, window close events and failed saves during exit. Windows profile tests check that prior saves and records stay separate, that all three slots start empty and that new journeys resume. Tests use temporary saves and dummy SDL drivers.
 
 The Tempest checks cover all 178 directed kingdom crossings, Far Reach landmarks, all four council outcomes, activity rewards, a rift defeat and reload, all eight breakable guardians, simulated dodging and Storm Run save isolation.
