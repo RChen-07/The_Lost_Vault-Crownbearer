@@ -23,7 +23,7 @@ Run the command for your system in the download folder. Compare the result with 
 (Get-FileHash -Algorithm SHA256 -LiteralPath .\Crownbearer.exe).Hash
 ~~~
 
-`06DB35BC10D4D4896D545316D2A7DC2AA202A25F73F5FF63E10A0F05F1739A4A`
+`3874B15A61BBB4CFBB011B6E8F7A750D65B2A0BC94A05DC952B2969FB6B35EEF`
 
 **macOS Terminal**
 
@@ -31,7 +31,7 @@ Run the command for your system in the download folder. Compare the result with 
 shasum -a 256 Crownbearer-macOS.zip
 ~~~
 
-`63ca1f2c36c973136ca991bdbd3f678ecc2df0406bb46f0e915a93f9624bace1`
+`a52003bab45a03e313d3f0bcec397065a929b5569a00614ca6b294e6de4dd211`
 
 If a direct download doesn't start, open the [Windows file](./Crownbearer.exe) or [Mac file](./Crownbearer-macOS.zip) on GitHub and select **Download raw file**.
 
@@ -41,14 +41,23 @@ If a direct download doesn't start, open the [Windows file](./Crownbearer.exe) o
 
 **English** · Click **F4 简体中文** in the upper-right corner of the title screen, or press **F4** at any time to cycle through English, Simplified Chinese and Traditional Chinese. You can also use the last row of **F10 → Language**. On some Mac keyboards, hold **Fn** with the function key.
 
-**简体中文** · 点击标题画面右上角的 **F4 简体中文**，或按 **F4** 在英文、简体中文和繁体中文之间切换。也可以按 **F10**，在最后一行 **语言** 中选择。按 **F1** 可体验六堂新手教学。
+**简体中文** · 点击标题画面右上角的 **F4 简体中文**，或按 **F4** 在英文、简体中文和繁体中文之间切换。也可以按 **F10**，在最后一行 **语言** 中选择。游戏会记住你的选择。
 
-**繁體中文** · 點選標題畫面右上角的語言按鈕兩次，或按 **F4** 在英文、簡體中文和繁體中文之間切換。也可以按 **F10**，在最後一行 **語言** 中選擇。按 **F1** 可體驗六堂新手教學。
+**繁體中文** · 點選標題畫面右上角的語言按鈕兩次，或按 **F4** 在英文、簡體中文和繁體中文之間切換。也可以按 **F10**，在最後一行 **語言** 中選擇。遊戲會記住你的選擇。
 
-The game remembers your choice across restarts. Switching languages keeps the current battle, dialogue and saves intact. On-screen key names match the keyboard. Both downloads include the Chinese text and a subset of Noto Sans CJK under the SIL Open Font License. The Chinese translations were prepared with offline machine assistance and manual editing. Some dialogue and generated messages may still have awkward phrasing.
+The game remembers your choice across restarts. Switching languages keeps the current battle, dialogue and saves intact. On-screen key names match the keyboard. Both downloads include the Chinese text and a subset of Noto Sans CJK under the SIL Open Font License. The Chinese text was revised from an offline translation draft. Traditional Chinese uses OpenCC with additional wording and punctuation edits.
+
+| Where to start | 简体中文 | 繁體中文 |
+| --- | --- | --- |
+| First Steps | 在标题画面按 **F1** 进入新手教学。练习不会影响存档。 | 在標題畫面按 **F1** 進入新手教學。練習不會影響存檔。 |
+| Quest directions | 在王国按 **L** 查看任务，按 **Tab** 打开地图。金色菱形会指引方向。 | 在王國按 **L** 查看任務，按 **Tab** 開啟地圖。金色菱形會指引方向。 |
+| Combat | 在荒野之路按 **J** 斩击，命中后恢复专注。按 **K** 消耗专注施法。 | 在荒野之路按 **J** 斬擊，命中後恢復專注。按 **K** 消耗專注施法。 |
+| Fishing | 按 **Space** 抛竿。按住让渔网右移，松开让它左移。尽量把鱼留在网里。 | 按 **Space** 拋竿。按住讓漁網右移，放開讓它左移。盡量把魚留在網裡。 |
+| Promises | 标有“归心”或“誓约”的回答会影响结局。 | 標有「歸心」或「誓約」的回答會影響結局。 |
 
 ## What's new
 
+- Chinese quest prompts now name the destination and the task. Combat previews show the enemy’s next move and the lower damage estimate when Chill applies.
 - The [Ability Tree](#ability-tree-and-fusions) shows the path to each skill, what a rank adds and which upgrades you can afford. Rank three opens a choice between two gifts per skill.
 - Battle cards show the fusion your next spell will trigger. Five new combinations bring the total to ten effects. Healing Light now clears Burn, Poison and Weakened.
 - **C** in the kingdom opens the illustrated Hero Record. Check your equipment, stats, exploration and current goal. Jump to skills or inventory from there.
