@@ -4,8 +4,8 @@ Travel the kingdom on foot, tame beasts and fight or befriend its guardians. You
 
 | Platform | Download | First launch |
 | --- | --- | --- |
-| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 19.7 MB | Open the executable. |
-| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 38.5 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
+| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 20.7 MB | Open the executable. |
+| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 39.5 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
 
 > [!WARNING]
 > **The downloads are unsigned.** Windows may show “Unknown publisher” or a [SmartScreen warning](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). The Mac app has no Apple Developer ID signature or notarization, so [macOS may block it](https://support.apple.com/en-us/102445). Check the download before running it.
@@ -23,7 +23,7 @@ Run the command for your system in the download folder. Compare the result with 
 (Get-FileHash -Algorithm SHA256 -LiteralPath .\Crownbearer.exe).Hash
 ~~~
 
-`2CBF66BAAFF21144590A08DCA113A12A4A624F21F68C43D42AE7F06A5003660D`
+`06DB35BC10D4D4896D545316D2A7DC2AA202A25F73F5FF63E10A0F05F1739A4A`
 
 **macOS Terminal**
 
@@ -31,11 +31,21 @@ Run the command for your system in the download folder. Compare the result with 
 shasum -a 256 Crownbearer-macOS.zip
 ~~~
 
-`4458d9fd81f14f4cf9136cf970690020320306ca78ae9acfe714f6f5f9980841`
+`63ca1f2c36c973136ca991bdbd3f678ecc2df0406bb46f0e915a93f9624bace1`
 
 If a direct download doesn't start, open the [Windows file](./Crownbearer.exe) or [Mac file](./Crownbearer-macOS.zip) on GitHub and select **Download raw file**.
 
 </details>
+
+## Language · 语言 · 語言
+
+**English** · Click **F4 简体中文** in the upper-right corner of the title screen, or press **F4** at any time to cycle through English, Simplified Chinese and Traditional Chinese. You can also use the last row of **F10 → Language**. On some Mac keyboards, hold **Fn** with the function key.
+
+**简体中文** · 点击标题画面右上角的 **F4 简体中文**，或按 **F4** 在英文、简体中文和繁体中文之间切换。也可以按 **F10**，在最后一行 **语言** 中选择。按 **F1** 可体验六堂新手教学。
+
+**繁體中文** · 點選標題畫面右上角的語言按鈕兩次，或按 **F4** 在英文、簡體中文和繁體中文之間切換。也可以按 **F10**，在最後一行 **語言** 中選擇。按 **F1** 可體驗六堂新手教學。
+
+The game remembers your choice across restarts. Switching languages keeps the current battle, dialogue and saves intact. On-screen key names match the keyboard. Both downloads include the Chinese text and a subset of Noto Sans CJK under the SIL Open Font License. The Chinese translations were prepared with offline machine assistance and manual editing. Some dialogue and generated messages may still have awkward phrasing.
 
 ## What's new
 
@@ -50,7 +60,7 @@ A fresh profile shows **Begin Journey** and three empty slots. Press **F1** to t
 
 1. Press **Enter** to continue or start. **1–3** select a slot and **N** starts a new journey. Choose a lineage and press **Enter**. Finish the opening conversation.
 2. Walk with **WASD** or the arrow keys and use **E** to interact. Press **Z** on the field to visit Cairn Valley. The guild door is directly north. Press **T** on the title screen for practice battles that leave your campaign alone.
-3. Press **F10** for display size, control bindings, combat speed, assisted timing, contrast and reduced flashes. **F11** toggles fullscreen. **M** mutes the game. Drag a window edge to resize. The picture keeps its shape, and clicks in the black bars are ignored. This guide uses the default keys. The main field and battle controls show your new keys when you rebind them.
+3. Press **F10** for language, display size, control bindings, combat speed, assisted timing, contrast and reduced flashes. **F11** toggles fullscreen. **M** mutes the game. Drag a window edge to resize. The picture keeps its shape, and clicks in the black bars are ignored. This guide uses the default keys. The main field and battle controls show your new keys when you rebind them.
 4. To try a gamepad, use the left stick or D-pad, **A** to interact or confirm and **B** to go back. **Back / Select** opens a grid of commands, including numbers for multiple-choice replies. In dodge waves try **A** to dash, **X** to slash, **Y** to jump, and the shoulder buttons for reflect and arts. Controller layouts can vary.
 
 ## Saves and play history
