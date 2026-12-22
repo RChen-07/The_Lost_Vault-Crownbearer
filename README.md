@@ -1,36 +1,52 @@
 # The Lost Vault: Crownbearer
 
-**[Download Crownbearer.exe for Windows](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 64-bit · 19.7 MB · Offline
+Travel the kingdom on foot, tame beasts and fight or befriend its guardians. Your promises can change the ending. Both downloads include the game, artwork and music for offline play.
+
+| Platform | Download | First launch |
+| --- | --- | --- |
+| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 19.7 MB | Open the executable. |
+| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 38.5 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
 
 > [!WARNING]
-> **This Windows build is unsigned.** Windows may show “Unknown publisher” or a [Microsoft Defender SmartScreen warning](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). Download from this repository and check the file before you run it.
+> **The downloads are unsigned.** Windows may show “Unknown publisher” or a [SmartScreen warning](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). The Mac app has no Apple Developer ID signature or notarization, so [macOS may block it](https://support.apple.com/en-us/102445). Check the download before running it.
 
-Double-click `Crownbearer.exe`. On first launch, **Begin Journey** appears above three empty slots. Press **Enter** to choose your hero or **F1** for six hands-on lessons. The game includes no saved characters, unlocked endings, achievements or high scores from previous players.
-
-This update adds a separate Windows save folder, resizable windows, clearer map labels and a more readable inventory. It also fixes clicks passing through menus, inconsistent walking speed and incorrect save confirmations. Look for suggested levels near guardians and try the new fishing movements in First Steps.
-
-**Age of Beasts** connects the kingdom's 61 destinations with a scrolling road map, adds three hidden settlements and lets you face all 30 guardians in real time. The original scenes, quest lines, turn-based battles, Cairn Valley and Far Reach are still available.
-
-For a boss challenge right away, press **B** at the title. For your first hunt, finish the opening conversation and press **F2**. Hold **Ctrl** to reach the smoking footprints, then press **E**.
-
-## Play on Windows
-
-If the download doesn't start, open [Crownbearer.exe](./Crownbearer.exe) on GitHub and choose **Download raw file**. If you have a ZIP, extract it first. The executable includes Python, Pygame, the artwork and all four music tracks. No installation is required.
+**Mac preview.** The package contains separate Apple silicon and Intel runtimes. Its structure, native library paths and shared game code were checked on Windows. Native Mac startup, sound and display still need verification. To test on a Mac, leave **Test Crownbearer.command** beside the app and open it. It runs an automated check in a temporary profile. A successful run prints **PASS**. Open the app normally to check graphics, controls and music.
 
 <details>
-<summary>Verify the Windows download with SHA-256</summary>
+<summary>Check the downloads with SHA-256</summary>
 
-Open PowerShell in the folder containing the game and run this command.
+Run the command for your system in the download folder. Compare the result with the value below it. If the values differ, leave the file closed and check the release version. A checksum confirms a file match. It does not verify publisher identity.
+
+**Windows PowerShell**
 
 ~~~powershell
 (Get-FileHash -Algorithm SHA256 -LiteralPath .\Crownbearer.exe).Hash
 ~~~
 
-The expected SHA-256 for this build is `A8A756989BFDC302266BC5AF3656FA7EEB8F176A10E9A12EB44A365CC2658816`.
+`2CBF66BAAFF21144590A08DCA113A12A4A624F21F68C43D42AE7F06A5003660D`
 
-If the values differ, leave the file closed and check that you downloaded the same version. A matching checksum confirms that the file matches this release. It does not verify the publisher's identity.
+**macOS Terminal**
+
+~~~sh
+shasum -a 256 Crownbearer-macOS.zip
+~~~
+
+`4458d9fd81f14f4cf9136cf970690020320306ca78ae9acfe714f6f5f9980841`
+
+If a direct download doesn't start, open the [Windows file](./Crownbearer.exe) or [Mac file](./Crownbearer-macOS.zip) on GitHub and select **Download raw file**.
 
 </details>
+
+## What's new
+
+- The [Ability Tree](#ability-tree-and-fusions) shows the path to each skill, what a rank adds and which upgrades you can afford. Rank three opens a choice between two gifts per skill.
+- Battle cards show the fusion your next spell will trigger. Five new combinations bring the total to ten effects. Healing Light now clears Burn, Poison and Weakened.
+- **C** in the kingdom opens the illustrated Hero Record. Check your equipment, stats, exploration and current goal. Jump to skills or inventory from there.
+- Health, Focus and Crown Charge values have space beside their bars. Buffs wrap onto separate lines. Long journal entries have pages, and you can inspect equipment perks before equipping items.
+
+## Start playing
+
+A fresh profile shows **Begin Journey** and three empty slots. Press **F1** to try six short lessons. On Mac, you may need **Fn** with a function key. Press **B** at the title to try a boss challenge. For your first hunt, finish the opening conversation and press **F2**. Hold **Ctrl** to reach the smoking footprints, then press **E**.
 
 1. Press **Enter** to continue or start. **1–3** select a slot and **N** starts a new journey. Choose a lineage and press **Enter**. Finish the opening conversation.
 2. Walk with **WASD** or the arrow keys and use **E** to interact. Press **Z** on the field to visit Cairn Valley. The guild door is directly north. Press **T** on the title screen for practice battles that leave your campaign alone.
@@ -39,11 +55,47 @@ If the values differ, leave the file closed and check that you downloaded the sa
 
 ## Saves and play history
 
-The first launch of this Windows build starts a new profile, even if an older version has saves on the same PC. The game ignores save files beside the executable. Once you start playing, your new saves, backups, settings and Storm Run record persist across launches.
+A new profile starts with empty slots and no previous records. Your own saves from the last Windows update remain available. The game ignores saves beside the executable. It stores your slots, backups, settings and Storm Run record in your account's save folder.
 
-- **Find your new saves.** Paste `%LOCALAPPDATA%\Crownbearer\Adventures` into File Explorer. Copies of this build under the same Windows account share this folder.
-- **Share the game.** Send just `Crownbearer.exe` and this README. The save folder stays on your PC.
-- **Bring back an older journey if you want it.** Close the game. Earlier Windows saves remain in `%LOCALAPPDATA%\Crownbearer`. For an empty slot, copy its `savegame.json`, `savegame-2.json` or `savegame-3.json` and matching `.bak` file, if present, into `Adventures`. Keep the originals and skip any files that already exist. Reopen the game and select that slot.
+| System | Save folder |
+| --- | --- |
+| Windows | `%LOCALAPPDATA%\Crownbearer\Adventures` |
+| macOS | `~/Library/Application Support/Crownbearer/Adventures` |
+
+To move a journey, close the game on both computers. In File Explorer or Finder's **Go to Folder**, open the matching location. Copy the chosen slot (`savegame.json`, `savegame-2.json` or `savegame-3.json`) and its matching `.bak` file if available. Use an empty slot and keep the originals. Earlier Windows versions saved directly under `%LOCALAPPDATA%\Crownbearer`.
+
+## Ability Tree and fusions
+
+Press **K** in the kingdom or valley. The three diamonds below each skill show its rank. A green plus means you can invest. A lock means a prerequisite is missing.
+
+| Action | How to do it |
+| --- | --- |
+| Inspect without spending | Click a skill or navigate with the arrows. Compare all three ranks. Base damage comes before critical hits, armor and other combat effects. |
+| Learn or upgrade | Press **Enter** or click the gold button to spend one point. On a locked skill the button takes you to the first missing prerequisite for free. **1–8** spend directly on the numbered skill. |
+| Change your build | **R** refunds one rank. Refund dependent skills first. The rank your lineage gives you at the start stays with you. |
+| Choose a gift | At rank three, click either gift or press **Enter** to switch. Your first gift activates automatically. You can change it for free. |
+| Find a fusion | Press **Tab** and click a recipe or use its number to inspect a skill. **Esc** returns to the tree. |
+| Cast in battle | Select **2** for Skills. The first cast primes a fusion. The second, different skill triggers the effect shown on its card. The order of the two spells doesn't matter. |
+
+**Try this first.** Start as a Royal Vanguard. Power Strike is already learned. Spend your two points on Whirlwind and Ember Bolt. Cast those two skills together to clear wisps, break armor and set the foe alight.
+
+<details>
+<summary>Eight skill pairs to try</summary>
+
+| Pair | Fusion | Effect |
+| --- | --- | --- |
+| Ember Bolt + Frost Nova | Steam fracture | Stun once and expose the enemy for three turns. |
+| Power Strike + Guardian Oath | Iron verdict | Stun the enemy and gain 20 shield. |
+| Solar Flash + Shadow Step | Eclipse | Gain two sparks and 20 Crown Charge. |
+| Healing Light + Frost Nova | Winter balm | Restore 12 Focus and guard for two turns. |
+| Whirlwind + Ember Bolt | Firestorm | Clear wisps, break armor and burn the foe for four turns. |
+| Guardian Oath + Solar Flash | Dawn choir | Gain 24 shield and three turns of regeneration. |
+| Healing Light + Shadow Step | Moonwell | Restore 16 Focus and gain a spark. |
+| Power Strike + Whirlwind | Gale blade | Clear wisps, break armor and expose the enemy. |
+
+Other pairs can also trigger Gale blade, Life weave or Falling star. Look at the skill cards after your first cast.
+
+</details>
 
 ## Using your bag
 
@@ -369,7 +421,7 @@ Check **Tab** for Wick's trails. Approach each golden spark and press **E** to r
 
 ## Running from the complete source
 
-The Windows download above contains the latest game. This release updates the executable and player guide only. The Python files on GitHub are from an earlier version. Building and testing this version requires the complete development folder, including `build_windows.py` and `test_journey.py`.
+The downloads above contain the latest game. This release updates the two game downloads and player guide only. The Python files on GitHub are from an earlier version. Building and testing this version requires the complete development folder, including `build_windows.py` and `test_journey.py`.
 
 If you have that folder, install Pygame if needed. Tested with Python 3.11 and Pygame 2.6.1.
 
@@ -405,10 +457,10 @@ Use the executable in `build\release`. The build packages only the four named tr
 - **E**: Collect items, open chests, smash crates, talk to NPCs, read lore tablets, and use shrines/fountains
 - **Q**: Use a Health Potion outside of battle
 - **G**: Cycle through your owned accessories
-- **K**: Open the Ability Tree (click nodes or press **1-8** to learn/upgrade)
+- **K** opens the Ability Tree. Select a skill to inspect it, then press **Enter** to invest. **1-8** spend a point directly.
 - **I**: Open Inventory & Arsenal (click or press **1-9 / 0** to switch weapons, **Tab** for the next page, click or **G** for accessories, **U** for Potion, **T** for Tonic)
-- **C**: Open Character Status & Run Statistics
-- **J** opens the Royal Chronicle. Use **Up/Down** or **Page Up/Page Down** to revisit chapters, inscriptions and stories. **Tab** shows achievements.
+- **C** opens the Hero Record in the kingdom.
+- **J** opens the Royal Chronicle. Use **Up/Down** or **Page Up/Page Down** to revisit chapters, inscriptions and stories. **Left/Right** or the mouse wheel turns pages within a long entry. **Tab** shows achievements.
 - **V**: Open Monster Bestiary
 - **TAB** opens or closes the world map and pauses movement.
 - **M**: Mute / Unmute sound effects and music
@@ -470,6 +522,6 @@ For the clues, ask Lyra, Brokk and Elara about the past. Other witnesses can giv
 
 When running from Python, slot 1 uses the original `savegame.json` next to `main.py`. Slots 2 and 3 use `savegame-2.json` and `savegame-3.json`. Older saves gain the new areas and activities automatically. Starting a fresh journey uses an empty slot when available. With all three full, the game asks before replacing the selected adventure. New Game + always needs an empty slot.
 
-With the complete source, run `python -B test_journey.py` for headless checks of routes, collision reachability, quests, attack patterns, weapons, spells, relics, practice isolation, side activities, mirror puzzles, companions, fishing, camp upgrades, sailing, save migration, permadeath, New Game +, dialogue, peace offers, the ferry notebook, both island epilogues, bird abilities, daily events and all five Crown endings. The checks also cover Cairn travel, the three valley endings, the sisters, the gauntlet, the Abyss, the silver hunt, hidden seals, equipment, keyboard remapping, simulated controller input and backup recovery. First Steps tests cover six lessons, returning to a paused derby, new accounts and fishing movement across frame rates. The Wild Roads checks cover all 64 areas, all 30 real-time guardian outcomes, hunts, weather crossings, climbing, weapon paths, dungeon saves, the Trial Forge, Last Howl and the six arena hazards. The tests also cover suggested levels, route finding, repeated Esc presses after defeat, window close events and failed saves during exit. Windows profile tests check that prior saves and records stay separate, that all three slots start empty and that new journeys resume. Tests use temporary saves and dummy SDL drivers.
+With the complete source, run `python -B test_journey.py` for headless checks of routes, collision reachability, quests, attack patterns, weapons, spells, relics, practice isolation, side activities, mirror puzzles, companions, fishing, camp upgrades, sailing, save migration, permadeath, New Game +, dialogue, peace offers, the ferry notebook, both island epilogues, bird abilities, daily events and all five Crown endings. The checks also cover Cairn travel, the three valley endings, the sisters, the gauntlet, the Abyss, the silver hunt, hidden seals, equipment, keyboard remapping, simulated controller input and backup recovery. First Steps tests cover six lessons, returning to a paused derby, new accounts and fishing movement across frame rates. The Wild Roads checks cover all 64 areas, all 30 real-time guardian outcomes, hunts, weather crossings, climbing, weapon paths, dungeon saves, the Trial Forge, Last Howl and the six arena hazards. The tests also cover suggested levels, route finding, repeated Esc presses after defeat, window close events and failed saves during exit. Windows profile tests check that prior saves and records stay separate, that all three slots start empty and that new journeys resume. Skill tests cover all 16 rank-three gifts, both orders of each skill pair, saved choices, refunds and the tree layout. Tests use temporary saves and dummy SDL drivers.
 
 The Tempest checks cover all 178 directed kingdom crossings, Far Reach landmarks, all four council outcomes, activity rewards, a rift defeat and reload, all eight breakable guardians, simulated dodging and Storm Run save isolation.
