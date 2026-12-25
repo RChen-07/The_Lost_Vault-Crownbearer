@@ -2,10 +2,14 @@
 
 Travel the kingdom on foot, tame beasts and fight or befriend its guardians. Your promises can change the ending. Both downloads include the game, artwork and music for offline play.
 
+**New in this update** — Press **F9** after the introduction to visit [Rowan’s Yard](#rowans-yard), where you can mine, grow crops, forge gear and make potions and scrolls. Press **Tab**, then **3** to compare [suggested levels on the illustrated map](#map-and-suggested-levels).
+
 | Platform | Download | First launch |
 | --- | --- | --- |
-| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 21.0 MB | Open the executable. |
-| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 39.7 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
+| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 22.5 MB | Open the executable. |
+| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 41.2 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
+
+If a download doesn't start, open the [Windows file](./Crownbearer.exe) or [Mac file](./Crownbearer-macOS.zip) on GitHub and select **Download raw file**.
 
 > [!WARNING]
 > **The downloads are unsigned.** Windows may show “Unknown publisher” or a [SmartScreen warning](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). The Mac app has no Apple Developer ID signature or notarization, so [macOS may block it](https://support.apple.com/en-us/102445). Check the download before running it.
@@ -23,7 +27,7 @@ Run the command for your system in the download folder. Compare the result with 
 (Get-FileHash -Algorithm SHA256 -LiteralPath .\Crownbearer.exe).Hash
 ~~~
 
-`5E4D6D12B5334280B2D6348FDA573651B5BEC9F979286E60847635CC260894D2`
+`6F3CD4DD6C9C1CB99CBD067E9EF60111B7F3E41B132D48EB7C9E44B633213A5A`
 
 **macOS Terminal**
 
@@ -31,13 +35,11 @@ Run the command for your system in the download folder. Compare the result with 
 shasum -a 256 Crownbearer-macOS.zip
 ~~~
 
-`86be670cab9308a5c4b9c3d3d1b20a07b3fb189392a0623368476d51cacf0c91`
-
-If a direct download doesn't start, open the [Windows file](./Crownbearer.exe) or [Mac file](./Crownbearer-macOS.zip) on GitHub and select **Download raw file**.
+`0951c96c7c4980d06e00eb04809ff61aeb1cb6a60199389a3a68ec8dc7d39e59`
 
 </details>
 
-[Your first ten minutes](#your-first-ten-minutes) · [New adventures](#the-river-remembers) · [Controls](#controls) · [Saves](#saves-and-play-history)
+[Your first ten minutes](#your-first-ten-minutes) · [Crafting and farming](#rowans-yard) · [Map and suggested levels](#map-and-suggested-levels) · [New adventures](#the-river-remembers) · [Controls](#controls) · [Saves](#saves-and-play-history)
 
 ## Language · 语言 · 語言
 
@@ -52,10 +54,52 @@ The game remembers your choice across restarts. Switching languages keeps the cu
 | Where to start | 简体中文 | 繁體中文 |
 | --- | --- | --- |
 | First Steps | 在标题画面按 **F1** 进入新手教学。练习不会影响存档。 | 在標題畫面按 **F1** 進入新手教學。練習不會影響存檔。 |
-| Quest directions | 在王国按 **L** 查看任务，按 **Tab** 打开地图。金色菱形会指引方向。 | 在王國按 **L** 查看任務，按 **Tab** 開啟地圖。金色菱形會指引方向。 |
+| Quest directions | 在王国按 **L** 查看任务，按 **Tab** 打开地图。按 **G** 定位目标，沿金色路线前往旗帜处。 | 在王國按 **L** 查看任務，按 **Tab** 開啟地圖。按 **G** 定位目標，沿金色路線前往旗幟處。 |
+| Suggested levels | 在王国地图按 **3**。选中地点，对比「建议等级」和「你的等级」。绿色表示不高于你，黄色表示高 1–2 级，红色表示高 3 级或以上。 | 在王國地圖按 **3**。選取地點，比較「建議等級」和「你的等級」。綠色表示不高於你，黃色表示高 1–2 級，紅色表示高 3 級以上。 |
+| Sealed roads | 选择封闭地点，按 **Enter** 查看钥匙或守卫的位置。用滚轮缩放，拖动地图查看周边，按 **0** 复位。 | 選取封閉地點，按 **Enter** 查看鑰匙或守衛的位置。用滾輪縮放，拖曳地圖查看周邊，按 **0** 重設。 |
 | Combat | 在荒野之路按 **J** 斩击，命中后恢复专注。按 **K** 消耗专注施法。 | 在荒野之路按 **J** 斬擊，命中後恢復專注。按 **K** 消耗專注施法。 |
 | Fishing | 按 **Space** 抛竿。按住让渔网右移，松开让它左移。尽量把鱼留在网里。 | 按 **Space** 拋竿。按住讓漁網右移，放開讓它左移。盡量把魚留在網裡。 |
 | Promises | 标有“归心”或“誓约”的回答会影响结局。 | 標有「歸心」或「誓約」的回答會影響結局。 |
+
+## Rowan’s Yard
+
+Press **F9** in the kingdom after the guided introduction, or walk to the sign southeast of **Rowan Cottage** and press **E**. If the new-control tip appears, press **Enter**. Walk to a station and press **E**, click its sign or press **1–6** to walk there. **Esc** backs out one step. Leaving the courtyard takes you back to your original position.
+
+**First craft** — Press **2** in the courtyard. Click the ripe herbs in the upper-left bed to harvest them. Press **Esc**, then **4** for Alchemy. Select Health Potion and press **Enter** to spend two herbs. **Q** drinks a potion while exploring. In turn-based combat, press **4** for Items.
+
+| Sign | What to try |
+| --- | --- |
+| **1** Mine | Walk to a vein. Press **E** to start, then **E** or **Space** when the marker reaches green. Gold grants a bonus. Two misses trigger assistance. Clear any three veins to open the lift to Cinder Hollow. Both floors replenish while you explore. |
+| **2** Garden | Choose **1** Herb, **2** Flax or **3** Bloom. Press **E** to plant, water, then harvest. Water in the green zone for an extra crop. Refill at the well. Harvest all three varieties and visit the windmill to irrigate the six beds automatically. Seeds are free. Watered crops take 12, 18 or 26 seconds of active play. |
+| **3** Forge | Use **Left / Right** or **Tab** to switch between Weapons, Upgrade and Armor. **Up / Down** chooses a recipe. **Enter** crafts, **R** equips owned gear, and **PgUp / PgDn** turns pages. |
+| **4** Alchemy | Brew health potions, focus tonics, firebombs, frost flasks and elixirs. Herbs use the same stock as mint gathered in the kingdom. |
+| **5** Scribe | Combine flax with other materials to make Iron Ward, Rift and Spring scrolls. Use them in battle with **4** then **5**, **7** or **8**, respectively. Rift breaks armor and increases damage taken by 25%. Spring adds 12 shield and regenerates 6 HP per turn for four turns. |
+| **6** Orders | Deliver supplies to five customers for gold. Completing all five doubles the output of health potions and focus tonics for this journey. |
+
+**Missing an ingredient?** Click its source in the recipe or press **Enter** to visit the first missing source. The garden preselects the right seed. **Esc** returns to that exact recipe. If an order calls for a scroll, you can go from the order to the scribe, collect flax, make the scroll and return to the order the same way.
+
+**Equipment** — Forge a Hunter’s Bow, Ember Staff, Frostbite Spear or Guardian Axe. Upgrade any owned weapon three times for +2 attack per rank, shared with the Listening Forge. Each Reed, Sun or Moon armor piece adds 3 starting shield. Complete a suit to unlock regeneration, extra Crown Charge or a spark, respectively. Reinforce the finished suit three more times for 2 additional shield each, up to 15 starting shield from the suit. Switch suits with **A** in the bag. Weapon ranks, armor and linings carry into New Game +.
+
+**简体中文**　在王国完成新手引导后按 **F9** 进入罗温工坊，也可在罗温小屋右下方的招牌前按 **E**。点击招牌或按 **1–6** 前往矿洞、农田、锻造台、炼金台、卷轴桌或委托板。先去农田收获左上角成熟的药草，再到炼金台按 **Enter** 调制生命药水。缺材料时点击对应的来源，按 **Esc** 回到原配方。锻造台用左右键切换武器、强化和防具，**R** 装备。战斗中按 **4**，再按 **5 / 7 / 8** 使用护盾、破甲或回春卷轴。
+
+**繁體中文**　在王國完成新手引導後按 **F9** 進入羅溫工坊，也可在羅溫小屋右下方的招牌前按 **E**。點擊招牌或按 **1–6** 前往礦洞、農田、鍛造臺、煉金臺、卷軸桌或委託板。先去農田收穫左上角成熟的藥草，再到煉金臺按 **Enter** 調製生命藥水。缺材料時點擊對應的來源，按 **Esc** 回到原配方。鍛造臺用左右鍵切換武器、強化和防具，**R** 裝備。戰鬥中按 **4**，再按 **5 / 7 / 8** 使用護盾、破甲或回春卷軸。
+
+## Map and suggested levels
+
+Press **Tab** in the kingdom, then **3** to show the suggested level for each remaining guardian. Hover over a landmark or use the arrow keys to compare **Suggested level** with **Your level**. You can inspect a sealed area before unlocking it.
+
+| Marker | How the encounter compares with your level |
+| --- | --- |
+| Green | Your level or lower |
+| Gold | 1–2 levels higher |
+| Red | At least 3 levels higher |
+
+On a first **Heroic** journey with default attack patterns, aim for **level 1** in the Courtyard, **2** in the Archivist’s Library, **3** in the Royal Armory, **6** in the King’s Crypt and **12** in the Crown Sanctum. These are recommendations. Difficulty, boss pattern settings and New Game + can change them. The risk assessment also considers your weapon and remaining health.
+
+- **1** shows landmarks, **2** highlights quests, **3** shows levels and **4** shows resources. **G** finds your current objective. **F5** opens map notes.
+- Use the wheel or **+ / −** to zoom. Drag to pan. Press **0** to see the whole kingdom again.
+- When a road is sealed, read the requirement in the side panel. **Enter** on **Show on map** selects the key or guardian you need and leaves your current quest intact.
+- **Enter** on an accessible destination sets a walking route or fast travels to a safe, visited location. **R** pins a walking route even when fast travel is available. In the field, hold **Ctrl** to follow the trail.
 
 ## Your first ten minutes
 
@@ -69,7 +113,7 @@ With no previous saves, **Guided start** is on. **F5** on the lineage screen swi
 | 2 | Tap **Space**. | You dash in the direction you face. |
 | 3 | Release the movement keys and hold **Ctrl**. | The hero follows the gold dots around obstacles. Release Ctrl to stop. |
 | 4 | Press **E** beside the plaque. | Read the inscription. If a dialogue box opens, press **Esc** to close it. You can use E on people, chests and fishing spots too. |
-| 5 | Open **Tab**, then close the map with **Esc**. | The gold outline marks the route. A flag marks the destination. Red roads require a key or a guardian encounter. |
+| 5 | Press **Tab**, then **3** to check suggested levels. Press **Esc** to return. | A mint arrow marks your position. The gold trail leads to the flag. Red roads need a key or a guardian encounter. |
 | 6 | Press **L** and choose a tale. | Try **A Horse for an Apple**. Press **Enter** to track it or **Esc** to keep the Crown quest. |
 | 7 | Open **I** to inspect your bag. | Close it with **Esc**. On the road, **Q** drinks a health potion. |
 | 8 | Open **K**. | Select a skill and check its cost. **Enter** learns a rank. **Esc** closes the tree. |
@@ -572,7 +616,7 @@ Use the executable in `build\release`. The build packages only the four named tr
   - **Solar Flash** (30 MP, needs Ember Bolt): Radiant damage, Burn x3, heal 20% HP, and +10 Shield.
   - **Frost Nova** (26 MP, needs Guardian Oath): Frost damage, 60% Stun chance, and Chill.
 - **15 weapons and eight accessories** include weapons such as the Hunter's Bow, Ember Staff, Frostbite Spear, Guardian Axe, Forgebreaker Maul, Crown Blade, Glacier Edge, and Nightfang Dagger. Each weapon has a unique combat perk. Accessories such as the Iron Signet, Starlight Lens, Moonblossom Ring, Dragonheart Talisman, Cutthroat Bandana, Barrow Amulet, and Glacier Pendant add stats, starting shields, or regeneration. Equip accessories from the Inventory screen or with **G**.
-- **6 Battle & Field Consumables**: Health Potion, Focus Tonic, Firebomb, Frost Flask, Iron Ward Scroll, and Elixir of Dawn. Use potions and tonics in the field, and all six items in battle from the ITEMS menu.
+- **8 battle items** include Health Potion, Focus Tonic, Firebomb, Frost Flask, Iron Ward Scroll, Elixir of Dawn, Rift Scroll and Spring Scroll. Use potions and tonics in the field and all eight items from the battle Items menu.
 - **Gold Economy & Merchant Vance**: Smash crates and urns, open guarded treasure chests, and defeat monsters to earn Gold. Merchant Vance at The Broken Gate sells 10 items: potions, tonics, battle items, and permanent upgrades (+2 ATK, +15 Max HP, +20 Max Focus, +5% Crit).
 - **23 side quests** take you across the railway islands and the old kingdom. Help Pip, Mayor Ada, Keeper Reed, Miller Nell, Ranger Tor, Scout Ivy, Stargazer Sera, Aeronaut Nia and the Bellflower crew. Light coastal signals, recover winter mail and wake the antler stones.
 - **Bestiary, achievements and autosave** let you track progress across 27 achievements with live toast popups. Browse the illustrated Bestiary (**V**), reread lore and stories (**J**), explore via the live Minimap / **TAB** World Map, and resume anytime via `savegame.json`.
