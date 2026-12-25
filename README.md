@@ -4,8 +4,8 @@ Travel the kingdom on foot, tame beasts and fight or befriend its guardians. You
 
 | Platform | Download | First launch |
 | --- | --- | --- |
-| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 20.7 MB | Open the executable. |
-| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 39.5 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
+| Windows 64-bit | **[Crownbearer.exe](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer.exe)** · 21.0 MB | Open the executable. |
+| macOS 11+ · Apple silicon and Intel | **[Crownbearer-macOS.zip](https://raw.githubusercontent.com/RChen-07/The_Lost_Vault-Crownbearer/main/Crownbearer-macOS.zip)** · 39.7 MB | Extract the ZIP in Finder, then open **Crownbearer.app**. |
 
 > [!WARNING]
 > **The downloads are unsigned.** Windows may show “Unknown publisher” or a [SmartScreen warning](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation). The Mac app has no Apple Developer ID signature or notarization, so [macOS may block it](https://support.apple.com/en-us/102445). Check the download before running it.
@@ -23,7 +23,7 @@ Run the command for your system in the download folder. Compare the result with 
 (Get-FileHash -Algorithm SHA256 -LiteralPath .\Crownbearer.exe).Hash
 ~~~
 
-`3874B15A61BBB4CFBB011B6E8F7A750D65B2A0BC94A05DC952B2969FB6B35EEF`
+`5E4D6D12B5334280B2D6348FDA573651B5BEC9F979286E60847635CC260894D2`
 
 **macOS Terminal**
 
@@ -31,11 +31,13 @@ Run the command for your system in the download folder. Compare the result with 
 shasum -a 256 Crownbearer-macOS.zip
 ~~~
 
-`a52003bab45a03e313d3f0bcec397065a929b5569a00614ca6b294e6de4dd211`
+`86be670cab9308a5c4b9c3d3d1b20a07b3fb189392a0623368476d51cacf0c91`
 
 If a direct download doesn't start, open the [Windows file](./Crownbearer.exe) or [Mac file](./Crownbearer-macOS.zip) on GitHub and select **Download raw file**.
 
 </details>
+
+[Your first ten minutes](#your-first-ten-minutes) · [New adventures](#the-river-remembers) · [Controls](#controls) · [Saves](#saves-and-play-history)
 
 ## Language · 语言 · 語言
 
@@ -55,7 +57,65 @@ The game remembers your choice across restarts. Switching languages keeps the cu
 | Fishing | 按 **Space** 抛竿。按住让渔网右移，松开让它左移。尽量把鱼留在网里。 | 按 **Space** 拋竿。按住讓漁網右移，放開讓它左移。盡量把魚留在網裡。 |
 | Promises | 标有“归心”或“誓约”的回答会影响结局。 | 標有「歸心」或「誓約」的回答會影響結局。 |
 
-## What's new
+## Your first ten minutes
+
+**On the title screen**, choose an empty slot with **1–3**, then press **Enter**. Choose a lineage with **1–4**. Royal Vanguard has extra protection. Choose Adventurer with **Left / Right** for gentler battles. Leave permadeath off while learning. Press **Enter** to embark.
+
+With no previous saves, **Guided start** is on. **F5** on the lineage screen switches between Guided start and Free start. In the field, **F5** opens the guide. The gold panel at the bottom shows one step at a time.
+
+| Step | What to do | What to look for |
+| --- | --- | --- |
+| 1 | Walk with the arrow keys or **WASD**. | After talking to Vance, find the stone plaque on the left side of the road. |
+| 2 | Tap **Space**. | You dash in the direction you face. |
+| 3 | Release the movement keys and hold **Ctrl**. | The hero follows the gold dots around obstacles. Release Ctrl to stop. |
+| 4 | Press **E** beside the plaque. | Read the inscription. If a dialogue box opens, press **Esc** to close it. You can use E on people, chests and fishing spots too. |
+| 5 | Open **Tab**, then close the map with **Esc**. | The gold outline marks the route. A flag marks the destination. Red roads require a key or a guardian encounter. |
+| 6 | Press **L** and choose a tale. | Try **A Horse for an Apple**. Press **Enter** to track it or **Esc** to keep the Crown quest. |
+| 7 | Open **I** to inspect your bag. | Close it with **Esc**. On the road, **Q** drinks a health potion. |
+| 8 | Open **K**. | Select a skill and check its cost. **Enter** learns a rank. **Esc** closes the tree. |
+| 9 | Open **N** for Mara's clues. | Return with **Esc**. Other field commands now have one-time tips. **Enter** tries the command. **Space** skips future tips. |
+
+Want to explore immediately? Press **F5**, then **Space** during the guided steps. Returning heroes keep full access. **F1** opens six separate practice lessons and leaves your adventure progress alone. Keys change by context. For example, **K** opens skills in the kingdom, jumps during a dodge wave and casts spells in a Wild Roads duel. **F10** lets you change key bindings or enable assisted timing.
+
+### Find a quest or pick a route
+
+1. In the kingdom, press **F5** then **Up** once to reach **Choose an adventure**. Pick a numbered trip. For ordinary side quests, use **L** and **Enter**. Tracking a new tale clears your previous manual pin.
+2. Check the strip at the bottom for the direction and name of the next room. **Hold Ctrl** to follow the trail to the marked exit and then the target. Walk the last steps toward a guardian yourself. **E** interacts with objects or people.
+3. For a custom route, open **Tab**, select a destination with the arrows and press **R**. Select a secured place with **Enter** for fast travel. To write a personal note, select the place with the arrows and press **F5**, **Enter**. Type your note and press **Enter** again. A pink dot marks a saved note. Editing it to be empty clears it.
+4. In **F5 → Display & dialogue**, choose text speed, high-contrast shapes for attack warnings and route markers, or hide the dotted trail. The guide pauses gameplay. **F8** opens photo mode in the kingdom. Use **+ / −** to zoom, arrows to pan, **Tab** to change filter and **Enter** to save a PNG in the **Photos** subfolder of your save folder.
+
+### 新手路线 · 新手路線
+
+**简体中文**　在标题画面按 **1–3** 选择空存档，按 **Enter** 进入角色选择。第一次游戏会自动开启新手引导。和万斯交谈后，按屏幕下方的提示操作。先用方向键移动，按 **Space** 冲刺。松开方向键，按住 **Ctrl** 跟随金色路线，到石碑旁按 **E**。接下来依次用 **Tab** 看地图、**L** 追踪任务、**I** 看背包、**K** 学技能、**N** 查看渡船笔记。每次按 **Esc** 返回。想直接探索，可在引导期间按 **F5** 再按 **Space**。
+
+**繁體中文**　在標題畫面按 **1–3** 選擇空存檔，按 **Enter** 進入角色選擇。第一次遊玩會自動開啟新手引導。和萬斯交談後，跟著畫面下方的提示操作。先用方向鍵移動，按 **Space** 衝刺。放開方向鍵，按住 **Ctrl** 跟隨金色路線，到石碑旁按 **E**。接著依序用 **Tab** 看地圖、**L** 追蹤任務、**I** 看背包、**K** 學技能、**N** 檢視渡船筆記。每次按 **Esc** 返回。想直接探索，可在引導期間按 **F5** 再按 **Space**。
+
+| 入口 | 简体中文 | 繁體中文 |
+| --- | --- | --- |
+| **F5 → ↑ → 1** | 追踪《第三十二张船票》，在翠鸟浅滩东北角寻找蓝衣人。 | 追蹤《第三十二張船票》，在翠鳥淺灘東北角尋找藍衣人。 |
+| **F5 → ↑ → 2** | 前往灯火小屋，和伙伴一起参加接力赛，照料小猫头鹰。 | 前往燈火小屋，和夥伴一起參加接力賽，照料小貓頭鷹。 |
+| **F5 → ↑ → 4** | 追踪坐骑任务。带一颗玫果给皮普，完成后按 H 骑乘。 | 追蹤坐騎任務。帶一顆玫果給皮普，完成後按 H 騎乘。 |
+| **F5 → ↑ → 5** | 取消其他路线，继续王冠主线。 | 取消其他路線，繼續王冠主線。 |
+| **F6** | 探索灯河。按 Tab 标记地点，R 潜水，H 骑月鹭飞行。 | 探索燈河。按 Tab 標記地點，R 潛水，H 騎月鷺飛行。 |
+| **F7** | 打开传承工坊。左右键换页，上下键选择，Enter 确认。 | 開啟傳承工坊。左右鍵換頁，上下鍵選擇，Enter 確認。 |
+| **F8** | 进入拍照模式。方向键移动镜头，Tab 换滤镜，Enter 保存。 | 進入拍照模式。方向鍵移動鏡頭，Tab 換濾鏡，Enter 儲存。 |
+| **B → D / G** | 标题画面按 B 进入试炼工坊。D 接每日委托，G 扮演守卫。 | 標題畫面按 B 進入試煉工坊。D 接每日委託，G 扮演守衛。 |
+
+**任务指引**　按 **L** 选任务，按 **Enter** 追踪。底部显示下一站和目的地。松开方向键，按住 **Ctrl** 跟随路线。到了目标附近按 **E** 互动。若道路封闭，按 **F5** 查看需要的钥匙或守卫。
+
+**任務指引**　按 **L** 選任務，按 **Enter** 追蹤。畫面下方會顯示下一站和目的地。放開方向鍵，按住 **Ctrl** 跟隨路線。到了目標附近按 **E** 互動。若道路封閉，按 **F5** 查看需要的鑰匙或守衛。
+
+## The River Remembers
+
+- **The Thirty-Second Ticket.** A man who looks like Vance waits in northeast Kingfisher Ford. Press **E** beside him. Follow the silver ripple, watch the timing cues and take the ticket to Bellwick. Your testimony and the people you help can open a third ending. Return after the rescue to see how the town changed.
+- **Lanternwater.** Step up to the little sailboat at Kingfisher Ford or Marigold Port and press **E**, or press **F6** in the field. Walk into the water to board a skiff. Use **Tab** and click a destination. **R** dives or surfaces and **H** calls the moon heron. Use **E** by a dock to disembark. **Esc** cancels an activity or returns to your departure point. Your next visit resumes river progress.
+- **People and places.** Search three archaeological sites for evidence, attend the castle hearing and choose how to tell the story. Get to know Mira or Orin, share river pearls and meet at Willow Chapel. Try seasonal fishing, stock the aquarium, run the tea house, play bells, race Finnick or explore the submerged ruins. Three Dice Hall uses in-game gold only. Look for a meteor at the eclipse. Return after a Crown ending for another rescue.
+- **Lantern Lodge.** Enter the small lodge in Ember Camp or Fellowship Dell. Walk or click to approach a friend. Use **E** to talk and **R** to invite or rest a companion. Start a relay at the bell. Station your partner on pad 1 with **E** and reach pad 2. The first three victories raise an owl. At the nest, choose a Sun owl for shield or a Moon owl for Focus.
+- **Legacy Atelier.** Press **F7** from the kingdom, bag, skill tree or hero record. Use **1–6** to switch pages, arrows to select and **Enter** or **R** to act. Choose Necromancer, Dragon Knight, Samurai or Beastmaster as you level up. At level six, equip a second path. Resolve two eligible encounters with a weapon to awaken it. Try **/** on the Arsenal page to search weapons. Develop allies, breed mounts for inherited bonuses, change your look and save up to three builds. Foals give bonuses to your existing mount. Combat path bonuses apply in turn-based fights.
+- **Battle objectives.** Lure the Tide Mother's tentacles into both anchors to free the ferry. For the Hour Heron, let your delayed echo stand on one clock while you reach the other. Read each boss's objective before the first wave. After defeat, **Y** reviews the last recorded dodge wave. **Enter** rehearses it in isolation.
+- **Trial Forge.** At the title press **B**. Press **G** to control one of eight guardians. Press **C** to enter a ten-digit practice code. It reproduces the setup and order, while attacks can still vary. The blue trail shows your best local route. Press **D** for three daily Crown Contracts. Complete two waves under special restrictions and collect the pink pearls. **Tab** on the board opens your seven-day medal cabinet. Contracts rotate at midnight UTC and work offline.
+
+## More updates
 
 - Chinese quest prompts now name the destination and the task. Combat previews show the enemy’s next move and the lower damage estimate when Chill applies.
 - The [Ability Tree](#ability-tree-and-fusions) shows the path to each skill, what a rank adds and which upgrades you can afford. Rank three opens a choice between two gifts per skill.
@@ -65,7 +125,7 @@ The game remembers your choice across restarts. Switching languages keeps the cu
 
 ## Start playing
 
-A fresh profile shows **Begin Journey** and three empty slots. Press **F1** to try six short lessons. On Mac, you may need **Fn** with a function key. Press **B** at the title to try a boss challenge. For your first hunt, finish the opening conversation and press **F2**. Hold **Ctrl** to reach the smoking footprints, then press **E**.
+A fresh profile shows **Begin Journey** and three empty slots. Press **F1** to try six short lessons. On Mac, you may need **Fn** with a function key. Press **B** at the title to try a boss challenge. For your first hunt, finish or skip the guided steps and press **F2**. Confirm the first-use tip with **Enter** if it appears. Hold **Ctrl** to reach the smoking footprints, then press **E**.
 
 1. Press **Enter** to continue or start. **1–3** select a slot and **N** starts a new journey. Choose a lineage and press **Enter**. Finish the opening conversation.
 2. Walk with **WASD** or the arrow keys and use **E** to interact. Press **Z** on the field to visit Cairn Valley. The guild door is directly north. Press **T** on the title screen for practice battles that leave your campaign alone.
@@ -74,7 +134,7 @@ A fresh profile shows **Begin Journey** and three empty slots. Press **F1** to t
 
 ## Saves and play history
 
-A new profile starts with empty slots and no previous records. Your own saves from the last Windows update remain available. The game ignores saves beside the executable. It stores your slots, backups, settings and Storm Run record in your account's save folder.
+A new profile starts with empty slots and no previous records. Your own saves from the last Windows update remain available. The game ignores saves beside the executable. It stores your slots, backups, settings and Storm Run record in your account's save folder. Daily medals and practice trails stay on this computer in `crown-contracts.json` and `trial-paths.json`. The downloads contain no player history.
 
 | System | Save folder |
 | --- | --- |
@@ -151,7 +211,7 @@ Select **First Steps** on the title screen or press **F1** in the prologue or wh
 
 ### A first hunt
 
-After the opening conversation, press **F2** in the field. At the Broken Gate, hold **Ctrl** to reach the smoking footprints. Press **E**, then **1** to follow Cinderwake. From an existing journey elsewhere, open **N** and press **Enter** on the first page to see the ranger's board.
+After finishing or skipping the guided steps, press **F2** in the field. At the Broken Gate, hold **Ctrl** to reach the smoking footprints. Press **E**, then **1** to follow Cinderwake. From an existing journey elsewhere, open **N** and press **Enter** on the first page to see the ranger's board.
 
 1. Follow the trail with **Ctrl**. Use **E** at each marker, including tunnels. Unlock sealed roads in the kingdom. On the road map, **Tab**, arrows and **Enter** pin a destination. **T** on the map restores the hunt pin.
 2. In the ambush, whittle the beast down until its crest shines gold. Get close and press **R** to break its armor. Follow the tracks and borrow a mount for the chase.
@@ -465,6 +525,9 @@ Start-Process -FilePath .\build\release\Crownbearer.exe -ArgumentList '--self-te
 Use the executable in `build\release`. The build packages only the four named tracks from the music folder and checks the final archive for player files. The optional self-test runs with an isolated profile, dummy audio and a headless display. Exit code 0 means it reached the title, loaded music, verified three empty slots and a zero Storm Run record, saved and restored a guild visit and a Far Reach decision, restored a hunt on the Wild Roads, entered a real-time ambush and a squad battle, started both Storm Run and a Trial Forge challenge, practiced with Vance and Fenn, resumed a derby, landed a fish, marked a reachable guardian, opened practice after defeat and checked the quit menu.
 
 ## Controls
+
+- **F4** changes language. **F5** opens the guide in the field. Use **Up / Down** to choose a section and **Left / Right** for another page.
+- **F6** opens Lanternwater. **F7** opens the Legacy Atelier. **F8** opens photo mode in the kingdom. Finish the guided steps or skip them with **F5**, then **Space**, to use all field commands.
 
 - On the title screen, **1–3** choose a save slot. **Enter** continues or begins a journey. **N** starts a fresh one. At lineage selection **1–4** choose a class and **Left/Right** change difficulty.
 - In the field **F** visits Ember Camp. In combat **F** or a click on the meter while the pointer is green parries the attack for roughly one third damage and 15 Crown Charge.
